@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:icon="@mipmap/icon_color"
+        android:id="@+id/color"
+        android:title="@string/bottom_color"/>
+    <item
+        android:icon="@mipmap/icon_mode"
+        android:id="@+id/mode"
+        android:title="@string/bottom_mode"/>
+    <item
+        android:icon="@mipmap/icon_music"
+        android:id="@+id/music"
+        android:title="@string/bottom_music"/>
+    <item
+        android:icon="@mipmap/icon_mic"
+        android:id="@+id/mic"
+        android:title="@string/bottom_mic"/>
+    <item
+        android:icon="@mipmap/icon_timer"
+        android:id="@+id/timer"
+        android:title="@string/bottom_timer"/>
+</menu>

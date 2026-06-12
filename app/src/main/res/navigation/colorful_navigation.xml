@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/colorful_navigation"
+    app:startDestination="@+id/color">
+    <fragment
+        android:label="fragment_color"
+        android:name="com.lenzetech.colorful.colorful_ui.color"
+        android:id="@+id/color"/>
+    <fragment
+        android:label="fragment_mode"
+        android:name="com.lenzetech.colorful.colorful_ui.mode"
+        android:id="@+id/mode"/>
+    <fragment
+        android:label="fragment_music"
+        android:name="com.lenzetech.colorful.colorful_ui.music"
+        android:id="@+id/music"/>
+    <fragment
+        android:label="fragment_mic"
+        android:name="com.lenzetech.colorful.colorful_ui.mic"
+        android:id="@+id/mic"/>
+    <fragment
+        android:label="fragment_timer"
+        android:name="com.lenzetech.colorful.colorful_ui.timer"
+        android:id="@+id/timer"/>
+</navigation>

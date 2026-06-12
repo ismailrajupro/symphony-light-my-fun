@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/container_color_btn"
+    android:layout_width="38dp"
+    android:layout_height="38dp">
+    <ImageView
+        android:id="@+id/imageview"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+    <TextView
+        android:textSize="10sp"
+        android:textColor="@color/back"
+        android:id="@+id/text_tip"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="W"
+        android:layout_centerInParent="true"
+        android:textAlignment="center"/>
+    <ImageButton
+        android:id="@+id/hook"
+        android:background="@drawable/style_circle"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_centerInParent="true"/>
+</RelativeLayout>
