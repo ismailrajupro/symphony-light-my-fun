@@ -10,7 +10,7 @@ android {
     defaultConfig {
         applicationId = "com.lenzetech.ledcolorful"
         minSdk = 19
-        targetSdk = 30
+        targetSdk = 34
         multiDexEnabled = true
         versionCode = 12
         versionName = "1.1.2"

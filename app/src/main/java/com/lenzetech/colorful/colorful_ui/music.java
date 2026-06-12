@@ -113,19 +113,26 @@ public class music extends Fragment implements View.OnClickListener {
 
     private void requestMusicPermission() {
         if (Build.VERSION.SDK_INT >= 23) {
-            if (getContext().checkSelfPermission("android.permission.READ_EXTERNAL_STORAGE") != 0) {
-                requestPermissions(new String[]{"android.permission.READ_EXTERNAL_STORAGE"}, 1);
-                Log.d("权限请求", "---读权限不够---");
+            boolean readOk;
+            if (Build.VERSION.SDK_INT >= 33) {
+                readOk = getContext().checkSelfPermission("android.permission.READ_MEDIA_AUDIO") == 0;
+                if (!readOk) {
+                    requestPermissions(new String[]{"android.permission.READ_MEDIA_AUDIO"}, 1);
+                    Log.d("权限请求", "---读音频权限不够---");
+                }
+            } else {
+                readOk = getContext().checkSelfPermission("android.permission.READ_EXTERNAL_STORAGE") == 0;
+                if (!readOk) {
+                    requestPermissions(new String[]{"android.permission.READ_EXTERNAL_STORAGE"}, 1);
+                    Log.d("权限请求", "---读权限不够---");
+                }
             }
-            if (getContext().checkSelfPermission("android.permission.WRITE_EXTERNAL_STORAGE") != 0) {
-                requestPermissions(new String[]{"android.permission.WRITE_EXTERNAL_STORAGE"}, 2);
-                Log.d("权限请求", "---写权限不够---");
-            }
-            if (getContext().checkSelfPermission("android.permission.RECORD_AUDIO") != 0) {
+            boolean recordOk = getContext().checkSelfPermission("android.permission.RECORD_AUDIO") == 0;
+            if (!recordOk) {
                 requestPermissions(new String[]{"android.permission.RECORD_AUDIO"}, 3);
                 Log.d("权限请求", "---录音权限不够---");
-                this.havePermission = false;
             }
+            this.havePermission = readOk && recordOk;
         }
     }
 
@@ -138,20 +145,21 @@ public class music extends Fragment implements View.OnClickListener {
             }
             Log.d("权限请求", "---读权限够了---");
             requestMusicPermission();
-            return;
-        }
-        if (i == 2) {
-            if (iArr.length <= 0 || iArr[0] != 0) {
-                return;
+            if (this.havePermission) {
+                LocalMusicUtils.getmusic(getContext());
+                InitListView();
+                MyPause();
             }
-            Log.d("权限请求", "---写权限够了---");
-            requestMusicPermission();
             return;
         }
         if (i == 3 && iArr.length > 0 && iArr[0] == 0) {
             Log.d("权限请求", "---录音权限够了---");
-            this.havePermission = true;
             requestMusicPermission();
+            if (this.havePermission) {
+                LocalMusicUtils.getmusic(getContext());
+                InitListView();
+                MyPause();
+            }
         }
     }
 
@@ -336,25 +344,13 @@ public class music extends Fragment implements View.OnClickListener {
             initView();
             Log.e("初始化", "");
         }
-        if (!this.mMediaPlayer.isPlaying()) {
-            this.mMediaPlayer.start();
-        }
         try {
-            if (this.mMediaPlayer.isPlaying()) {
-                this.mMediaPlayer.reset();
-            }
+            this.mMediaPlayer.reset();
             this.mMediaPlayer.setDataSource(getContext(), uri);
             this.mMediaPlayer.prepare();
+            this.mMediaPlayer.start();
         } catch (IOException e) {
             e.printStackTrace();
-        }
-        MediaPlayer mediaPlayer = this.mMediaPlayer;
-        if (mediaPlayer != null) {
-            if (mediaPlayer.isPlaying()) {
-                this.mMediaPlayer.pause();
-            } else {
-                this.mMediaPlayer.start();
-            }
         }
         getProgress();
         synchronized (this.songAdapter) {
@@ -364,6 +360,7 @@ public class music extends Fragment implements View.OnClickListener {
 
     /* JADX INFO: Access modifiers changed from: private */
     public void getProgress() {
+        stopTimer();
         Timer timer = new Timer();
         this.timer = timer;
         timer.schedule(new TimerTask() { // from class: com.lenzetech.colorful.colorful_ui.music.5

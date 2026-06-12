@@ -7,6 +7,7 @@ import android.database.Cursor;
 import android.graphics.Bitmap;
 import android.graphics.BitmapFactory;
 import android.net.Uri;
+import android.os.Build;
 import android.os.ParcelFileDescriptor;
 import android.provider.MediaStore;
 import com.lenzetech.colorful.entity.Song;
@@ -26,33 +27,33 @@ public class LocalMusicUtils {
     private static long id;
     public static List<Song> list;
     private static String name;
-    private static String path;
     private static String singer;
     private static long size;
     public static Song song;
 
     public static List<Song> getmusic(Context context) {
         list = new ArrayList();
-        Cursor cursorQuery = context.getContentResolver().query(MediaStore.Audio.Media.EXTERNAL_CONTENT_URI, null, null, null, "title_key");
+        ContentResolver cr = context.getContentResolver();
+        Uri uri = MediaStore.Audio.Media.EXTERNAL_CONTENT_URI;
+        Cursor cursorQuery = cr.query(uri, null, null, null, "title_key");
         if (cursorQuery != null) {
             while (cursorQuery.moveToNext()) {
                 song = new Song();
                 name = cursorQuery.getString(cursorQuery.getColumnIndexOrThrow("_display_name"));
                 id = cursorQuery.getLong(cursorQuery.getColumnIndexOrThrow("_id"));
                 singer = cursorQuery.getString(cursorQuery.getColumnIndexOrThrow("artist"));
-                path = cursorQuery.getString(cursorQuery.getColumnIndexOrThrow("_data"));
                 duration = cursorQuery.getInt(cursorQuery.getColumnIndexOrThrow("duration"));
                 size = cursorQuery.getLong(cursorQuery.getColumnIndexOrThrow("_size"));
                 albumId = cursorQuery.getLong(cursorQuery.getColumnIndexOrThrow("album_id"));
                 album = cursorQuery.getString(cursorQuery.getColumnIndexOrThrow("album"));
                 song.setSinger(singer);
-                song.setPath(path);
+                song.setPath("content://media/external/audio/media/" + id);
                 song.setDuration(duration);
                 song.setSize(size);
                 song.setId(id);
                 song.setAlbumId(albumId);
                 song.setAlbum(album);
-                if (size > 800000) {
+                if (size > 100000) {
                     if (name.contains("-")) {
                         String[] strArrSplit = name.split("-");
                         String str = strArrSplit[0];
