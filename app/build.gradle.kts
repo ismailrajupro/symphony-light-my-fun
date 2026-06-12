@@ -41,6 +41,7 @@ android {
         abortOnError = false
         checkReleaseBuilds = false
     }
+
 }
 
 dependencies {
@@ -61,12 +62,6 @@ dependencies {
     implementation("org.jetbrains.kotlin:kotlin-stdlib:1.9.20")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.7.3")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3")
-
-    // FastBle
-    implementation("com.clj.fastble:FastBleLib:2.4.0")
-
-    // SwipeRecyclerView
-    implementation("com.yanzhenjie.recyclerview:x:1.3.2")
 
     // AndroidX annotations
     implementation("androidx.annotation:annotation:1.7.0")

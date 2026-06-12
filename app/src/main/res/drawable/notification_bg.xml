@@ -2,8 +2,8 @@
 <selector xmlns:android="http://schemas.android.com/apk/res/android" android:exitFadeDuration="@android:integer/config_mediumAnimTime">
     <item
         android:state_pressed="true"
-        android:drawable="0x7f08008b"/>
+        android:drawable="@drawable/notification_bg_normal_pressed"/>
     <item
         android:state_pressed="false"
-        android:drawable="0x7f08008a"/>
+        android:drawable="@drawable/notification_bg_normal"/>
 </selector>
