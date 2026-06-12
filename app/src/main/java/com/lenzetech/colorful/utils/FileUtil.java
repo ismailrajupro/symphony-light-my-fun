@@ -21,10 +21,9 @@ public class FileUtil {
             file.mkdirs();
         }
         File file2 = new File(str2);
-        if (file2.exists()) {
-            return;
+        if (!file2.exists()) {
+            file2.mkdirs();
         }
-        file2.mkdirs();
     }
 
     public static boolean isExitSDCard() {

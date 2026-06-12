@@ -1,7 +1,7 @@
 package com.lenzetech.colorful.application;
 
-import android.app.Application;
 import android.bluetooth.BluetoothGatt;
+import androidx.multidex.MultiDexApplication;
 import android.util.Log;
 import com.clj.fastble.BleManager;
 import com.clj.fastble.callback.BleGattCallback;
@@ -25,7 +25,7 @@ import java.util.Map;
 import org.greenrobot.eventbus.EventBus;
 
 /* JADX INFO: loaded from: classes.dex */
-public class MyApplication extends Application {
+public class MyApplication extends MultiDexApplication {
     public static final String CharacterUuid = "0000FFF3-0000-1000-8000-00805f9b34fb";
     public static final String CharacterUuidNotify = "0000FFF4-0000-1000-8000-00805f9b34fb";
     public static final String ServiceUuid = "0000FFF0-0000-1000-8000-00805f9b34fb";

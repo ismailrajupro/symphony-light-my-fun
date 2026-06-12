@@ -334,7 +334,7 @@ public class ColorView02 extends View {
         Code decompiled incorrectly, please refer to instructions dump.
     */
     private boolean isInside(float f, float f2) {
-        float fSqrt;
+        float fSqrt = 0.0f;
         float f3 = this.circleX;
         if (f == f3) {
             float f4 = this.circleY;
@@ -406,7 +406,7 @@ public class ColorView02 extends View {
             invalidate();
             this.p1 = new Point(Math.round(this.circleX), Math.round(this.circleY));
             this.p2 = new Point(Math.round(motionEvent.getX()), Math.round(motionEvent.getY()));
-            double dAtan22 = Math.atan2(r0.x - this.p1.x, this.p1.y - this.p2.y);
+            double dAtan22 = Math.atan2(this.p2.x - this.p1.x, this.p1.y - this.p2.y);
             this.angle = dAtan22;
             this.theta = dAtan22 * 57.29577951308232d;
             int iIntValue2 = new Double(this.theta).intValue();

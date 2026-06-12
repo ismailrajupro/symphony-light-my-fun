@@ -82,8 +82,8 @@ public class LocalMusicUtils {
     }
 
     public static Bitmap getArtwork(Context context, long j, long j2, boolean z, boolean z2) throws Throwable {
-        BitmapFactory.Options options;
-        InputStream inputStreamOpenInputStream;
+        BitmapFactory.Options options = null;
+        InputStream inputStreamOpenInputStream = null;
         Bitmap artworkFromFile;
         InputStream inputStream = null;
         if (j2 < 0) {
@@ -100,6 +100,7 @@ public class LocalMusicUtils {
         if (uriWithAppendedId == null) {
             return null;
         }
+        Throwable th = null;
         try {
             try {
                 InputStream inputStreamOpenInputStream2 = contentResolver.openInputStream(uriWithAppendedId);
@@ -119,14 +120,14 @@ public class LocalMusicUtils {
                     inputStreamOpenInputStream = contentResolver.openInputStream(uriWithAppendedId);
                 } catch (FileNotFoundException unused) {
                     inputStream = inputStreamOpenInputStream2;
-                } catch (Throwable th) {
-                    th = th;
+                } catch (Throwable th_inner) {
+                    th = th_inner;
                     inputStream = inputStreamOpenInputStream2;
                 }
             } catch (Throwable th2) {
                 th = th2;
             }
-        } catch (FileNotFoundException unused2) {
+        } catch (Exception ignored) {
         }
         try {
             Bitmap bitmapDecodeStream = BitmapFactory.decodeStream(inputStreamOpenInputStream, null, options);
@@ -138,7 +139,7 @@ public class LocalMusicUtils {
                 }
             }
             return bitmapDecodeStream;
-        } catch (FileNotFoundException unused3) {
+        } catch (Exception ignored) {
             inputStream = inputStreamOpenInputStream;
             Bitmap artworkFromFile2 = getArtworkFromFile(context, j, j2);
             if (artworkFromFile2 != null) {
@@ -183,7 +184,7 @@ public class LocalMusicUtils {
         Code decompiled incorrectly, please refer to instructions dump.
     */
     private static Bitmap getArtworkFromFile(Context context, long j, long j2) {
-        FileDescriptor fileDescriptor;
+        FileDescriptor fileDescriptor = null;
         if (j2 < 0 && j < 0) {
             throw new IllegalArgumentException("Must specify an album or a song id");
         }

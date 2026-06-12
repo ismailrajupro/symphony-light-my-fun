@@ -346,7 +346,7 @@ public class ColorView03 extends View {
         Code decompiled incorrectly, please refer to instructions dump.
     */
     private boolean isInside(float f, float f2) {
-        float fSqrt;
+        float fSqrt = 0.0f;
         float f3 = this.circleX;
         if (f == f3) {
             float f4 = this.circleY;

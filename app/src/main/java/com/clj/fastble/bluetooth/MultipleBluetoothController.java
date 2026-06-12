@@ -59,7 +59,7 @@ public class MultipleBluetoothController {
         Code decompiled incorrectly, please refer to instructions dump.
     */
     public synchronized boolean isContainDevice(BleDevice bleDevice) {
-        boolean z;
+        boolean z = false;
         if (bleDevice != null) {
             z = this.bleLruHashMap.containsKey(bleDevice.getKey());
         }
@@ -71,7 +71,7 @@ public class MultipleBluetoothController {
         Code decompiled incorrectly, please refer to instructions dump.
     */
     public synchronized boolean isContainDevice(BluetoothDevice bluetoothDevice) {
-        boolean z;
+        boolean z = false;
         if (bluetoothDevice != null) {
             BleLruHashMap<String, BleBluetooth> bleLruHashMap = this.bleLruHashMap;
             StringBuilder sb = new StringBuilder();

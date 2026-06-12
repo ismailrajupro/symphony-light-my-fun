@@ -468,7 +468,7 @@ public class SwipeRecyclerView extends RecyclerView {
         Code decompiled incorrectly, please refer to instructions dump.
     */
     public boolean onInterceptTouchEvent(MotionEvent motionEvent) {
-        SwipeMenuLayout swipeMenuLayout;
+        SwipeMenuLayout swipeMenuLayout = null;
         boolean z;
         SwipeMenuLayout swipeMenuLayout2;
         ViewParent parent;

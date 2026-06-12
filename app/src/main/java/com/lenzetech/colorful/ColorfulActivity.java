@@ -277,22 +277,16 @@ public class ColorfulActivity extends BleLibPermissionBtActivity implements View
 
     /* JADX INFO: Access modifiers changed from: private */
     public void changeTopbar(int i) {
-        switch (i) {
-            case com.lenzetech.ledcolorful.R.id.color /* 2131296388 */:
-                this.tvTopbar.setText(getResources().getString(com.lenzetech.ledcolorful.R.string.title_color));
-                break;
-            case com.lenzetech.ledcolorful.R.id.mic /* 2131296520 */:
-                this.tvTopbar.setText(getResources().getString(com.lenzetech.ledcolorful.R.string.title_mic));
-                break;
-            case com.lenzetech.ledcolorful.R.id.mode /* 2131296528 */:
-                this.tvTopbar.setText(getResources().getString(com.lenzetech.ledcolorful.R.string.title_mode));
-                break;
-            case com.lenzetech.ledcolorful.R.id.music /* 2131296559 */:
-                this.tvTopbar.setText(getResources().getString(com.lenzetech.ledcolorful.R.string.title_music));
-                break;
-            case com.lenzetech.ledcolorful.R.id.timer /* 2131296720 */:
-                this.tvTopbar.setText(getResources().getString(com.lenzetech.ledcolorful.R.string.title_timer));
-                break;
+        if (i == com.lenzetech.ledcolorful.R.id.color) {
+            this.tvTopbar.setText(getResources().getString(com.lenzetech.ledcolorful.R.string.title_color));
+        } else if (i == com.lenzetech.ledcolorful.R.id.mic) {
+            this.tvTopbar.setText(getResources().getString(com.lenzetech.ledcolorful.R.string.title_mic));
+        } else if (i == com.lenzetech.ledcolorful.R.id.mode) {
+            this.tvTopbar.setText(getResources().getString(com.lenzetech.ledcolorful.R.string.title_mode));
+        } else if (i == com.lenzetech.ledcolorful.R.id.music) {
+            this.tvTopbar.setText(getResources().getString(com.lenzetech.ledcolorful.R.string.title_music));
+        } else if (i == com.lenzetech.ledcolorful.R.id.timer) {
+            this.tvTopbar.setText(getResources().getString(com.lenzetech.ledcolorful.R.string.title_timer));
         }
     }
 
@@ -367,19 +361,15 @@ public class ColorfulActivity extends BleLibPermissionBtActivity implements View
                 this.drawerLayout.openDrawer(5);
                 return;
             }
-            switch (id) {
-                case com.lenzetech.ledcolorful.R.id.ll_about /* 2131296510 */:
-                    this.drawerLayout.closeDrawer(5);
-                    startActivity(new Intent(this, (Class<?>) AboutActivity.class));
-                    break;
-                case com.lenzetech.ledcolorful.R.id.ll_set_line /* 2131296511 */:
-                    this.drawerLayout.closeDrawer(5);
-                    showSetLineDialog();
-                    break;
-                case com.lenzetech.ledcolorful.R.id.ll_set_point /* 2131296512 */:
-                    this.drawerLayout.closeDrawer(5);
-                    showSetPointDialog();
-                    break;
+            if (id == com.lenzetech.ledcolorful.R.id.ll_about) {
+                this.drawerLayout.closeDrawer(5);
+                startActivity(new Intent(this, (Class<?>) AboutActivity.class));
+            } else if (id == com.lenzetech.ledcolorful.R.id.ll_set_line) {
+                this.drawerLayout.closeDrawer(5);
+                showSetLineDialog();
+            } else if (id == com.lenzetech.ledcolorful.R.id.ll_set_point) {
+                this.drawerLayout.closeDrawer(5);
+                showSetPointDialog();
             }
         }
     }

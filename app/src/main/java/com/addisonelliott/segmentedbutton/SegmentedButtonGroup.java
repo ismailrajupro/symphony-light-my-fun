@@ -202,7 +202,7 @@ public class SegmentedButtonGroup extends LinearLayout {
             segmentedButton2._setOnVisibilityChangedListener(new SegmentedButton.OnVisibilityChangedListener() { // from class: com.addisonelliott.segmentedbutton.-$$Lambda$SegmentedButtonGroup$UXFQbLMqdiPhwjq2UcNFuzt9b64
                 @Override // com.addisonelliott.segmentedbutton.SegmentedButton.OnVisibilityChangedListener
                 public final void onVisibilityChanged(SegmentedButton segmentedButton3, int i2) {
-                    this.f$0.lambda$addView$0$SegmentedButtonGroup(segmentedButton3, i2);
+                    SegmentedButtonGroup.this.lambda$addView$0$SegmentedButtonGroup(segmentedButton3, i2);
                 }
             });
             boolean z = this.ripple;
@@ -311,7 +311,8 @@ public class SegmentedButtonGroup extends LinearLayout {
     int getButtonPositionFromX(float f) {
         int i = 0;
         while (i < this.buttons.size()) {
-            if (this.buttons.get(i).getVisibility() != 8 && f <= r1.getRight()) {
+            SegmentedButton sb = this.buttons.get(i);
+            if (sb.getVisibility() != 8 && f <= sb.getRight()) {
                 break;
             }
             i++;
@@ -322,8 +323,9 @@ public class SegmentedButtonGroup extends LinearLayout {
     float getButtonPositionFromXF(float f) {
         int i = 0;
         while (i < this.buttons.size()) {
-            if (this.buttons.get(i).getVisibility() != 8 && f < r1.getRight()) {
-                return i + ((f - r1.getLeft()) / r1.getWidth());
+            SegmentedButton sb = this.buttons.get(i);
+            if (sb.getVisibility() != 8 && f < sb.getRight()) {
+                return i + ((f - sb.getLeft()) / sb.getWidth());
             }
             i++;
         }
@@ -623,7 +625,7 @@ public class SegmentedButtonGroup extends LinearLayout {
             valueAnimatorOfFloat.addUpdateListener(new ValueAnimator.AnimatorUpdateListener() { // from class: com.addisonelliott.segmentedbutton.-$$Lambda$SegmentedButtonGroup$vUVfHv1nfFmZG1ESPUrIzcoCfmM
                 @Override // android.animation.ValueAnimator.AnimatorUpdateListener
                 public final void onAnimationUpdate(ValueAnimator valueAnimator2) {
-                    this.f$0.lambda$setPosition$1$SegmentedButtonGroup(arrayList, z2, valueAnimator2);
+                    SegmentedButtonGroup.this.lambda$setPosition$1$SegmentedButtonGroup(arrayList, z2, valueAnimator2);
                 }
             });
             this.buttonAnimator.setDuration(this.selectionAnimationDuration);

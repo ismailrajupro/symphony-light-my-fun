@@ -175,58 +175,48 @@ public class color extends Fragment implements View.OnTouchListener {
                     for (int i2 = 0; i2 < color.this.colorBtnList.size(); i2++) {
                         color.this.colorBtnList.get(i2).setShowHook(false);
                     }
-                    switch (view2.getId()) {
-                        case R.id.button_11 /* 2131296353 */:
-                            color.this.currentSelectBtnIndex = 1;
-                            color.this.colorBtn11.setShowHook(true);
-                            color.this.setConcentValueType(ShareData.getColorTypeByIndex(color.this.getContext(), 1));
-                            color.this.sendColorByid1to6(1);
-                            break;
-                        case R.id.button_12 /* 2131296354 */:
-                            color.this.currentSelectBtnIndex = 2;
-                            color.this.colorBtn12.setShowHook(true);
-                            color.this.setConcentValueType(ShareData.getColorTypeByIndex(color.this.getContext(), 2));
-                            color.this.sendColorByid1to6(2);
-                            break;
-                        case R.id.button_13 /* 2131296355 */:
-                            color.this.currentSelectBtnIndex = 3;
-                            color.this.colorBtn13.setShowHook(true);
-                            color.this.setConcentValueType(ShareData.getColorTypeByIndex(color.this.getContext(), 3));
-                            color.this.sendColorByid1to6(3);
-                            break;
-                        case R.id.button_14 /* 2131296356 */:
-                            color.this.currentSelectBtnIndex = 4;
-                            color.this.colorBtn14.setShowHook(true);
-                            color.this.setConcentValueType(ShareData.getColorTypeByIndex(color.this.getContext(), 4));
-                            color.this.sendColorByid1to6(4);
-                            break;
-                        case R.id.button_15 /* 2131296357 */:
-                            color.this.currentSelectBtnIndex = 5;
-                            color.this.changColorRGB(0, 0, 255);
-                            color.this.colorBtn15.setShowHook(true);
-                            color.this.sbgChangeColor.setPosition(2, true);
-                            color.this.sendColorByid1to6(5);
-                            break;
-                        case R.id.button_21 /* 2131296360 */:
-                            color.this.changColorRGB(255, 0, 0);
-                            color.this.colorBtn21.setShowHook(true);
-                            break;
-                        case R.id.button_22 /* 2131296361 */:
-                            color.this.changColorRGB(255, 255, 0);
-                            color.this.colorBtn22.setShowHook(true);
-                            break;
-                        case R.id.button_23 /* 2131296362 */:
-                            color.this.changColorRGB(0, 255, 0);
-                            color.this.colorBtn23.setShowHook(true);
-                            break;
-                        case R.id.button_24 /* 2131296363 */:
-                            color.this.changColorRGB(0, 255, 255);
-                            color.this.colorBtn24.setShowHook(true);
-                            break;
-                        case R.id.button_25 /* 2131296364 */:
-                            color.this.changColorRGB(255, 254, 255);
-                            color.this.colorBtn25.setShowHook(true);
-                            break;
+                    int id = view2.getId();
+                    if (id == R.id.button_11) {
+                        color.this.currentSelectBtnIndex = 1;
+                        color.this.colorBtn11.setShowHook(true);
+                        color.this.setConcentValueType(ShareData.getColorTypeByIndex(color.this.getContext(), 1));
+                        color.this.sendColorByid1to6(1);
+                    } else if (id == R.id.button_12) {
+                        color.this.currentSelectBtnIndex = 2;
+                        color.this.colorBtn12.setShowHook(true);
+                        color.this.setConcentValueType(ShareData.getColorTypeByIndex(color.this.getContext(), 2));
+                        color.this.sendColorByid1to6(2);
+                    } else if (id == R.id.button_13) {
+                        color.this.currentSelectBtnIndex = 3;
+                        color.this.colorBtn13.setShowHook(true);
+                        color.this.setConcentValueType(ShareData.getColorTypeByIndex(color.this.getContext(), 3));
+                        color.this.sendColorByid1to6(3);
+                    } else if (id == R.id.button_14) {
+                        color.this.currentSelectBtnIndex = 4;
+                        color.this.colorBtn14.setShowHook(true);
+                        color.this.setConcentValueType(ShareData.getColorTypeByIndex(color.this.getContext(), 4));
+                        color.this.sendColorByid1to6(4);
+                    } else if (id == R.id.button_15) {
+                        color.this.currentSelectBtnIndex = 5;
+                        color.this.changColorRGB(0, 0, 255);
+                        color.this.colorBtn15.setShowHook(true);
+                        color.this.sbgChangeColor.setPosition(2, true);
+                        color.this.sendColorByid1to6(5);
+                    } else if (id == R.id.button_21) {
+                        color.this.changColorRGB(255, 0, 0);
+                        color.this.colorBtn21.setShowHook(true);
+                    } else if (id == R.id.button_22) {
+                        color.this.changColorRGB(255, 255, 0);
+                        color.this.colorBtn22.setShowHook(true);
+                    } else if (id == R.id.button_23) {
+                        color.this.changColorRGB(0, 255, 0);
+                        color.this.colorBtn23.setShowHook(true);
+                    } else if (id == R.id.button_24) {
+                        color.this.changColorRGB(0, 255, 255);
+                        color.this.colorBtn24.setShowHook(true);
+                    } else if (id == R.id.button_25) {
+                        color.this.changColorRGB(255, 254, 255);
+                        color.this.colorBtn25.setShowHook(true);
                     }
                 }
             });
@@ -349,19 +339,15 @@ public class color extends Fragment implements View.OnTouchListener {
 
     @Override // android.view.View.OnTouchListener
     public boolean onTouch(View view, MotionEvent motionEvent) {
-        switch (view.getId()) {
-            case R.id.colorview_01 /* 2131296391 */:
-                this.colorArray = this.colorView01.getRGBArray();
-                break;
-            case R.id.colorview_02 /* 2131296392 */:
-                this.colorArray = this.colorView02.getRGBArray();
-                break;
-            case R.id.colorview_03 /* 2131296393 */:
-                this.colorArray = this.colorView03.getRGBArray();
-                break;
-            case R.id.colorview_04 /* 2131296394 */:
-                this.colorArray = this.colorView04.getRGBArray();
-                break;
+        int viewId = view.getId();
+        if (viewId == R.id.colorview_01) {
+            this.colorArray = this.colorView01.getRGBArray();
+        } else if (viewId == R.id.colorview_02) {
+            this.colorArray = this.colorView02.getRGBArray();
+        } else if (viewId == R.id.colorview_03) {
+            this.colorArray = this.colorView03.getRGBArray();
+        } else if (viewId == R.id.colorview_04) {
+            this.colorArray = this.colorView04.getRGBArray();
         }
         if (motionEvent.getAction() == 1) {
             this.isTouching = false;
@@ -373,34 +359,30 @@ public class color extends Fragment implements View.OnTouchListener {
             writeColorByMode();
         }
         Log.e("颜色变化", this.currentSelectBtnIndex + ",R" + this.colorArray[0] + ",G" + this.colorArray[1] + ",B" + this.colorArray[2]);
-        switch (view.getId()) {
-            case R.id.colorview_01 /* 2131296391 */:
-                ShareData.setColorTypeByIndex(getContext(), this.currentSelectBtnIndex, 0);
-                if (this.currentSelectBtnIndex == 5) {
-                    for (int i = 0; i < this.colorBtnList.size(); i++) {
-                        this.colorBtnList.get(i).setShowHook(false);
-                    }
-                    this.currentSelectBtnIndex = 1;
-                    this.colorBtnList.get(0).setShowHook(true);
+        if (viewId == R.id.colorview_01) {
+            ShareData.setColorTypeByIndex(getContext(), this.currentSelectBtnIndex, 0);
+            if (this.currentSelectBtnIndex == 5) {
+                for (int i = 0; i < this.colorBtnList.size(); i++) {
+                    this.colorBtnList.get(i).setShowHook(false);
                 }
-                break;
-            case R.id.colorview_02 /* 2131296392 */:
-                this.currentSelectBtnIndex = 5;
-                for (int i2 = 0; i2 < this.colorBtnList.size(); i2++) {
-                    this.colorBtnList.get(i2).setShowHook(false);
+                this.currentSelectBtnIndex = 1;
+                this.colorBtnList.get(0).setShowHook(true);
+            }
+        } else if (viewId == R.id.colorview_02) {
+            this.currentSelectBtnIndex = 5;
+            for (int i2 = 0; i2 < this.colorBtnList.size(); i2++) {
+                this.colorBtnList.get(i2).setShowHook(false);
+            }
+            this.colorBtnList.get(4).setShowHook(true);
+        } else if (viewId == R.id.colorview_04) {
+            ShareData.setColorTypeByIndex(getContext(), this.currentSelectBtnIndex, 1);
+            if (this.currentSelectBtnIndex == 5) {
+                for (int i3 = 0; i3 < this.colorBtnList.size(); i3++) {
+                    this.colorBtnList.get(i3).setShowHook(false);
                 }
-                this.colorBtnList.get(4).setShowHook(true);
-                break;
-            case R.id.colorview_04 /* 2131296394 */:
-                ShareData.setColorTypeByIndex(getContext(), this.currentSelectBtnIndex, 1);
-                if (this.currentSelectBtnIndex == 5) {
-                    for (int i3 = 0; i3 < this.colorBtnList.size(); i3++) {
-                        this.colorBtnList.get(i3).setShowHook(false);
-                    }
-                    this.currentSelectBtnIndex = 1;
-                    this.colorBtnList.get(0).setShowHook(true);
-                }
-                break;
+                this.currentSelectBtnIndex = 1;
+                this.colorBtnList.get(0).setShowHook(true);
+            }
         }
         Context context = getContext();
         int i4 = this.currentSelectBtnIndex;

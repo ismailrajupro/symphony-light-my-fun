@@ -161,19 +161,9 @@ public class ColorView04 extends View {
         this.height = i2;
         this.width = i;
         Log.d(TAG, "onSizeChanged: view height:" + i2 + " width:" + i);
-        if (i == i2) {
-            this.circleX = i / 2;
-            this.circleY = i2 / 2;
-            this.circleRadius = r3 - this.padding;
-        } else if (i > i2) {
-            this.circleX = i / 2;
-            this.circleY = i2 / 2;
-            this.circleRadius = r3 - this.padding;
-        } else if (i < i2) {
-            this.circleX = i / 2;
-            this.circleY = i2 / 2;
-            this.circleRadius = r3 - this.padding;
-        }
+        this.circleX = i / 2;
+        this.circleY = i2 / 2;
+        this.circleRadius = (Math.min(i, i2) / 2) - this.padding;
         float f = this.circleRadius;
         float f2 = f / 25.0f;
         this.pointRadius = f2;
@@ -261,7 +251,7 @@ public class ColorView04 extends View {
         Code decompiled incorrectly, please refer to instructions dump.
     */
     private boolean isInside(float f, float f2) {
-        float fSqrt;
+        float fSqrt = 0.0f;
         float f3 = this.circleX;
         if (f == f3) {
             float f4 = this.circleY;

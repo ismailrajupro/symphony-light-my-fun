@@ -8,11 +8,8 @@ import java.util.Map;
 public class BleLruHashMap<K, V> extends LinkedHashMap<K, V> {
     private final int MAX_SIZE;
 
-    /* JADX WARN: Illegal instructions before constructor call */
     public BleLruHashMap(int i) {
-        double d = i;
-        Double.isNaN(d);
-        super(((int) Math.ceil(d / 0.75d)) + 1, 0.75f, true);
+        super(i, 0.75f);
         this.MAX_SIZE = i;
     }
 

@@ -87,7 +87,7 @@ public class VoiceDBModule {
                 while (VoiceDBModule.this.isThreading) {
                     try {
                         if (VoiceDBModule.this.isListener) {
-                            VoiceDBModule.this.volume = r1.mMediaRecorder.getMaxAmplitude();
+                            VoiceDBModule.this.volume = VoiceDBModule.this.mMediaRecorder.getMaxAmplitude();
                             if (VoiceDBModule.this.volume > 0.0f && VoiceDBModule.this.volume < 1000000.0f) {
                                 Calculator.setDbCount(((float) Math.log10(VoiceDBModule.this.volume)) * 20.0f);
                                 Log.e("分贝信息", Calculator.dbstart + "");

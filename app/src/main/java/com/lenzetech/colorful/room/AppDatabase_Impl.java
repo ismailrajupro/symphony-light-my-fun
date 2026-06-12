@@ -31,7 +31,7 @@ public final class AppDatabase_Impl extends AppDatabase {
             }
 
             @Override // androidx.room.RoomOpenHelper.Delegate
-            protected void onCreate(SupportSQLiteDatabase supportSQLiteDatabase) {
+            public void onCreate(SupportSQLiteDatabase supportSQLiteDatabase) {
                 if (AppDatabase_Impl.this.mCallbacks != null) {
                     int size = AppDatabase_Impl.this.mCallbacks.size();
                     for (int i = 0; i < size; i++) {

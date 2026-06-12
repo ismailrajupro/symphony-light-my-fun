@@ -434,7 +434,7 @@ public class BleBluetooth {
 
     /* JADX INFO: Access modifiers changed from: private */
     public synchronized void refreshDeviceCache() {
-        Method method;
+        Method method = null;
         BluetoothGatt bluetoothGatt;
         try {
             method = BluetoothGatt.class.getMethod("refresh", new Class[0]);
@@ -443,7 +443,11 @@ public class BleBluetooth {
             e.printStackTrace();
         }
         if (method != null && (bluetoothGatt = this.bluetoothGatt) != null) {
-            BleLog.i("refreshDeviceCache, is success:  " + ((Boolean) method.invoke(bluetoothGatt, new Object[0])).booleanValue());
+            try {
+                BleLog.i("refreshDeviceCache, is success:  " + ((Boolean) method.invoke(bluetoothGatt, new Object[0])).booleanValue());
+            } catch (Exception e2) {
+                BleLog.i("exception occur while invoking refresh: " + e2.getMessage());
+            }
         }
     }
 

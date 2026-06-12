@@ -343,7 +343,7 @@ public class WheelPicker extends View implements IDebug, IWheelPicker, Runnable 
                 float f6 = i12;
                 this.mMatrixRotate.postTranslate(f5, f6);
                 this.mCamera.save();
-                this.mCamera.translate(0.0f, 0.0f, computeDepth(r2));
+                this.mCamera.translate(0.0f, 0.0f, computeDepth((int) f2));
                 this.mCamera.getMatrix(this.mMatrixDepth);
                 this.mCamera.restore();
                 this.mMatrixDepth.preTranslate(f3, f4);
@@ -395,7 +395,7 @@ public class WheelPicker extends View implements IDebug, IWheelPicker, Runnable 
                 canvas.drawLine(this.mRectDrawn.left, f8, this.mRectDrawn.right, f8, this.mPaint);
                 this.mPaint.setColor(-13421586);
                 this.mPaint.setStyle(Paint.Style.STROKE);
-                canvas.drawRect(this.mRectDrawn.left, i14 - this.mHalfItemHeight, this.mRectDrawn.right, r11 + this.mItemHeight, this.mPaint);
+                canvas.drawRect(this.mRectDrawn.left, i14 - this.mHalfItemHeight, this.mRectDrawn.right, i14 + this.mHalfItemHeight, this.mPaint);
                 canvas.restore();
             }
             i4++;

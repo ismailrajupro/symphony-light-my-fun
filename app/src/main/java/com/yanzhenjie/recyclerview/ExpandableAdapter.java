@@ -42,11 +42,6 @@ public abstract class ExpandableAdapter<VH extends ViewHolder> extends RecyclerV
         return TYPE_PARENT;
     }
 
-    @Override // androidx.recyclerview.widget.RecyclerView.Adapter
-    public /* bridge */ /* synthetic */ void onBindViewHolder(RecyclerView.ViewHolder viewHolder, int i, List list) {
-        onBindViewHolder((ViewHolder) viewHolder, i, (List<Object>) list);
-    }
-
     public final boolean isExpanded(int i) {
         return this.mExpandItemArray.get(i, false);
     }

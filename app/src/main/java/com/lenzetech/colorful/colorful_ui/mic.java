@@ -135,19 +135,14 @@ public class mic extends Fragment implements View.OnClickListener {
         this.rgMicMode.setOnCheckedChangeListener(new RadioGroup.OnCheckedChangeListener() { // from class: com.lenzetech.colorful.colorful_ui.mic.2
             @Override // android.widget.RadioGroup.OnCheckedChangeListener
             public void onCheckedChanged(RadioGroup radioGroup, int i) {
-                switch (i) {
-                    case R.id.rb_classic /* 2131296604 */:
-                        MyApplication.getInstance().write(new byte[]{-68, 17, 1, 1, 85});
-                        break;
-                    case R.id.rb_disco /* 2131296605 */:
-                        MyApplication.getInstance().write(new byte[]{-68, 17, 1, 4, 85});
-                        break;
-                    case R.id.rb_dynamic /* 2131296606 */:
-                        MyApplication.getInstance().write(new byte[]{-68, 17, 1, 3, 85});
-                        break;
-                    case R.id.rb_soft /* 2131296607 */:
-                        MyApplication.getInstance().write(new byte[]{-68, 17, 1, 2, 85});
-                        break;
+                if (i == R.id.rb_classic) {
+                    MyApplication.getInstance().write(new byte[]{-68, 17, 1, 1, 85});
+                } else if (i == R.id.rb_disco) {
+                    MyApplication.getInstance().write(new byte[]{-68, 17, 1, 4, 85});
+                } else if (i == R.id.rb_dynamic) {
+                    MyApplication.getInstance().write(new byte[]{-68, 17, 1, 3, 85});
+                } else if (i == R.id.rb_soft) {
+                    MyApplication.getInstance().write(new byte[]{-68, 17, 1, 2, 85});
                 }
             }
         });

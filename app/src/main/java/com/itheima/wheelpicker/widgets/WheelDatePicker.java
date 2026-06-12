@@ -59,7 +59,7 @@ public class WheelDatePicker extends LinearLayout implements WheelPicker.OnItemS
     }
 
     private void setMaximumWidthTextYear() {
-        String strValueOf = String.valueOf(this.mPickerYear.getData().get(r0.size() - 1));
+        String strValueOf = String.valueOf(this.mPickerYear.getData().get(this.mPickerYear.getData().size() - 1));
         StringBuilder sb = new StringBuilder();
         for (int i = 0; i < strValueOf.length(); i++) {
             sb.append("0");

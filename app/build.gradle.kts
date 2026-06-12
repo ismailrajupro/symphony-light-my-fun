@@ -11,6 +11,7 @@ android {
         applicationId = "com.lenzetech.ledcolorful"
         minSdk = 19
         targetSdk = 30
+        multiDexEnabled = true
         versionCode = 12
         versionName = "1.1.2"
     }
@@ -65,4 +66,5 @@ dependencies {
 
     // AndroidX annotations
     implementation("androidx.annotation:annotation:1.7.0")
+    implementation("androidx.multidex:multidex:2.0.1")
 }

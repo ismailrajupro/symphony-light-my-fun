@@ -22,7 +22,7 @@ public class ColorUtils {
     public static int getColor(int i, int i2, float f) {
         int iRed = Color.red(i);
         int iBlue = Color.blue(i);
-        return Color.rgb((int) (iRed + ((Color.red(i2) - iRed) * f)), (int) (Color.green(i) + ((Color.green(i2) - r5) * f)), (int) (iBlue + ((Color.blue(i2) - iBlue) * f)));
+        return Color.rgb((int) (iRed + ((Color.red(i2) - iRed) * f)), (int) (Color.green(i) + ((Color.green(i2) - Color.green(i)) * f)), (int) (iBlue + ((Color.blue(i2) - iBlue) * f)));
     }
 
     public static void initColors() {

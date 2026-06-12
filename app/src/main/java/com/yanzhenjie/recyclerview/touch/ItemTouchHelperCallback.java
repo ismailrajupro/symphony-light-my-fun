@@ -80,8 +80,8 @@ class ItemTouchHelperCallback extends ItemTouchHelper.Callback {
 
     @Override // androidx.recyclerview.widget.ItemTouchHelper.Callback
     public void onChildDraw(Canvas canvas, RecyclerView recyclerView, RecyclerView.ViewHolder viewHolder, float f, float f2, int i, boolean z) {
-        float fAbs;
-        int width;
+        float fAbs = 0f;
+        int width = 0;
         if (i == 1) {
             RecyclerView.LayoutManager layoutManager = recyclerView.getLayoutManager();
             float f3 = 1.0f;

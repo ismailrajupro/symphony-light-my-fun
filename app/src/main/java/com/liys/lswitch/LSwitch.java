@@ -80,10 +80,10 @@ public class LSwitch extends BaseSwitch {
     @Override // android.view.View
     protected void onDraw(Canvas canvas) {
         super.onDraw(canvas);
-        RectF rectF = new RectF(0.0f, (this.mHeight - this.trackHeight) / 2, this.mWidth, r1 + r0);
+        RectF rectF = new RectF(0.0f, (this.mHeight - this.trackHeight) / 2, this.mWidth, (this.mHeight + this.trackHeight) / 2.0f);
         int i = this.trackRadius;
         canvas.drawRoundRect(rectF, i, i, this.paintTrack);
-        RectF rectF2 = new RectF(this.animatorValue, (this.mHeight - this.thumbHeight) / 2, this.animatorValue + this.thumbWidth, r1 + r0);
+        RectF rectF2 = new RectF(this.animatorValue, (this.mHeight - this.thumbHeight) / 2, this.animatorValue + this.thumbWidth, (this.mHeight + this.thumbHeight) / 2.0f);
         int i2 = this.thumbRadius;
         canvas.drawRoundRect(rectF2, i2, i2, this.paintThumb);
         drawText(canvas);

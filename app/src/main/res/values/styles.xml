@@ -11,5 +11,9 @@
     <style name="Widget.Support.CoordinatorLayout" parent="@android:style/Widget">
         <item name="statusBarBackground">#000000</item>
     </style>
+    <!-- Placeholder styles for Material test layouts -->
+    <style name="TestStyleWithLineHeight" parent=""/>
+    <style name="TestStyleWithLineHeightAppearance" parent=""/>
+    <style name="TestStyleWithThemeLineHeightAttribute" parent=""/>
 </resources>
 

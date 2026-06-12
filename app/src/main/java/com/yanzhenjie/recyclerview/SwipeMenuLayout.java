@@ -254,7 +254,7 @@ public class SwipeMenuLayout extends FrameLayout implements Controller {
 
     float distanceInfluenceForSnapDuration(float f) {
         Double.isNaN(f - 0.5f);
-        return (float) Math.sin((float) (r0 * 0.4712389167638204d));
+        return (float) Math.sin((float) ((f - 0.5f) * 0.4712389167638204d));
     }
 
     private void judgeOpenClose(int i, int i2) {

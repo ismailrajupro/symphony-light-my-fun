@@ -57,28 +57,21 @@ public class timer extends Fragment implements View.OnClickListener {
     View.OnClickListener onClickListener_open = new View.OnClickListener() { // from class: com.lenzetech.colorful.colorful_ui.timer.3
         @Override // android.view.View.OnClickListener
         public void onClick(View view) {
-            switch (view.getId()) {
-                case R.id.button_11 /* 2131296353 */:
-                    timer.this.week_select_open[0] = true ^ timer.this.week_select_open[0];
-                    break;
-                case R.id.button_12 /* 2131296354 */:
-                    timer.this.week_select_open[1] = !timer.this.week_select_open[1];
-                    break;
-                case R.id.button_13 /* 2131296355 */:
-                    timer.this.week_select_open[2] = true ^ timer.this.week_select_open[2];
-                    break;
-                case R.id.button_14 /* 2131296356 */:
-                    timer.this.week_select_open[3] = true ^ timer.this.week_select_open[3];
-                    break;
-                case R.id.button_15 /* 2131296357 */:
-                    timer.this.week_select_open[4] = true ^ timer.this.week_select_open[4];
-                    break;
-                case R.id.button_16 /* 2131296358 */:
-                    timer.this.week_select_open[5] = true ^ timer.this.week_select_open[5];
-                    break;
-                case R.id.button_17 /* 2131296359 */:
-                    timer.this.week_select_open[6] = true ^ timer.this.week_select_open[6];
-                    break;
+            int openId = view.getId();
+            if (openId == R.id.button_11) {
+                timer.this.week_select_open[0] = true ^ timer.this.week_select_open[0];
+            } else if (openId == R.id.button_12) {
+                timer.this.week_select_open[1] = !timer.this.week_select_open[1];
+            } else if (openId == R.id.button_13) {
+                timer.this.week_select_open[2] = true ^ timer.this.week_select_open[2];
+            } else if (openId == R.id.button_14) {
+                timer.this.week_select_open[3] = true ^ timer.this.week_select_open[3];
+            } else if (openId == R.id.button_15) {
+                timer.this.week_select_open[4] = true ^ timer.this.week_select_open[4];
+            } else if (openId == R.id.button_16) {
+                timer.this.week_select_open[5] = true ^ timer.this.week_select_open[5];
+            } else if (openId == R.id.button_17) {
+                timer.this.week_select_open[6] = true ^ timer.this.week_select_open[6];
             }
             timer.this.updateWeekByData();
             timer.this.setOpenSet();
@@ -87,28 +80,21 @@ public class timer extends Fragment implements View.OnClickListener {
     View.OnClickListener onClickListener_close = new View.OnClickListener() { // from class: com.lenzetech.colorful.colorful_ui.timer.4
         @Override // android.view.View.OnClickListener
         public void onClick(View view) {
-            switch (view.getId()) {
-                case R.id.button_21 /* 2131296360 */:
-                    timer.this.week_select_close[0] = true ^ timer.this.week_select_close[0];
-                    break;
-                case R.id.button_22 /* 2131296361 */:
-                    timer.this.week_select_close[1] = !timer.this.week_select_close[1];
-                    break;
-                case R.id.button_23 /* 2131296362 */:
-                    timer.this.week_select_close[2] = true ^ timer.this.week_select_close[2];
-                    break;
-                case R.id.button_24 /* 2131296363 */:
-                    timer.this.week_select_close[3] = true ^ timer.this.week_select_close[3];
-                    break;
-                case R.id.button_25 /* 2131296364 */:
-                    timer.this.week_select_close[4] = true ^ timer.this.week_select_close[4];
-                    break;
-                case R.id.button_26 /* 2131296365 */:
-                    timer.this.week_select_close[5] = true ^ timer.this.week_select_close[5];
-                    break;
-                case R.id.button_27 /* 2131296366 */:
-                    timer.this.week_select_close[6] = true ^ timer.this.week_select_close[6];
-                    break;
+            int closeId = view.getId();
+            if (closeId == R.id.button_21) {
+                timer.this.week_select_close[0] = true ^ timer.this.week_select_close[0];
+            } else if (closeId == R.id.button_22) {
+                timer.this.week_select_close[1] = !timer.this.week_select_close[1];
+            } else if (closeId == R.id.button_23) {
+                timer.this.week_select_close[2] = true ^ timer.this.week_select_close[2];
+            } else if (closeId == R.id.button_24) {
+                timer.this.week_select_close[3] = true ^ timer.this.week_select_close[3];
+            } else if (closeId == R.id.button_25) {
+                timer.this.week_select_close[4] = true ^ timer.this.week_select_close[4];
+            } else if (closeId == R.id.button_26) {
+                timer.this.week_select_close[5] = true ^ timer.this.week_select_close[5];
+            } else if (closeId == R.id.button_27) {
+                timer.this.week_select_close[6] = true ^ timer.this.week_select_close[6];
             }
             timer.this.updateWeekByData();
             timer.this.setCloseSet();
@@ -384,13 +370,11 @@ public class timer extends Fragment implements View.OnClickListener {
 
     @Override // android.view.View.OnClickListener
     public void onClick(View view) {
-        switch (view.getId()) {
-            case R.id.time_text_close /* 2131296718 */:
-                chooseTime(2);
-                break;
-            case R.id.time_text_open /* 2131296719 */:
-                chooseTime(1);
-                break;
+        int id = view.getId();
+        if (id == R.id.time_text_close) {
+            chooseTime(2);
+        } else if (id == R.id.time_text_open) {
+            chooseTime(1);
         }
     }
 }

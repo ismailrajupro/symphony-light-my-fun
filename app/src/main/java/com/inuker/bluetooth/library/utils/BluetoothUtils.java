@@ -184,8 +184,8 @@ public class BluetoothUtils {
         Code decompiled incorrectly, please refer to instructions dump.
     */
     public static boolean refreshGattCache(BluetoothGatt bluetoothGatt) {
-        Method method;
-        boolean zBooleanValue;
+        Method method = null;
+        boolean zBooleanValue = false;
         if (bluetoothGatt != null) {
             try {
                 method = BluetoothGatt.class.getMethod("refresh", new Class[0]);
@@ -194,9 +194,11 @@ public class BluetoothUtils {
             }
             if (method != null) {
                 method.setAccessible(true);
-                zBooleanValue = ((Boolean) method.invoke(bluetoothGatt, new Object[0])).booleanValue();
-            } else {
-                zBooleanValue = false;
+                try {
+                    zBooleanValue = ((Boolean) method.invoke(bluetoothGatt, new Object[0])).booleanValue();
+                } catch (Exception e2) {
+                    BluetoothLog.e(e2);
+                }
             }
         }
         BluetoothLog.v(String.format("refreshDeviceCache return %b", Boolean.valueOf(zBooleanValue)));

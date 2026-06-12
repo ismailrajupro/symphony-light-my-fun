@@ -85,7 +85,7 @@ public class music extends Fragment implements View.OnClickListener {
             if (music.this.currentFrequency < 0) {
                 return;
             }
-            music.this.converArgbToRgb(ColorUtils.argb((r9.currentVolume - 30) * 0.02f, Color.red(ColorUtils.COLOR_LIST_140[music.this.currentFrequency % 140]), Color.green(ColorUtils.COLOR_LIST_140[music.this.currentFrequency % 140]), Color.blue(ColorUtils.COLOR_LIST_140[music.this.currentFrequency % 140])));
+            music.this.converArgbToRgb(ColorUtils.argb((music.this.currentVolume - 30) * 0.02f, Color.red(ColorUtils.COLOR_LIST_140[music.this.currentFrequency % 140]), Color.green(ColorUtils.COLOR_LIST_140[music.this.currentFrequency % 140]), Color.blue(ColorUtils.COLOR_LIST_140[music.this.currentFrequency % 140])));
         }
     };
     boolean isMusicRhy = true;
@@ -213,33 +213,28 @@ public class music extends Fragment implements View.OnClickListener {
     @Override // android.view.View.OnClickListener
     public void onClick(View view) {
         if (this.havePermission) {
-            switch (view.getId()) {
-                case R.id.music_btn_last /* 2131296560 */:
-                    if (LocalMusicUtils.list != null && LocalMusicUtils.list.size() > 0) {
-                        int i = this.currentPlaySongIndex;
-                        if (i - 1 < 0) {
-                            this.currentPlaySongIndex = LocalMusicUtils.list.size() - 1;
-                        } else {
-                            this.currentPlaySongIndex = i - 1;
-                        }
-                        PlayMusicByIndex(this.currentPlaySongIndex);
-                        break;
+            int id = view.getId();
+            if (id == R.id.music_btn_last) {
+                if (LocalMusicUtils.list != null && LocalMusicUtils.list.size() > 0) {
+                    int i = this.currentPlaySongIndex;
+                    if (i - 1 < 0) {
+                        this.currentPlaySongIndex = LocalMusicUtils.list.size() - 1;
+                    } else {
+                        this.currentPlaySongIndex = i - 1;
                     }
-                    break;
-                case R.id.music_btn_next /* 2131296561 */:
-                    if (LocalMusicUtils.list != null && LocalMusicUtils.list.size() > 0) {
-                        if (this.currentPlaySongIndex + 1 >= LocalMusicUtils.list.size()) {
-                            this.currentPlaySongIndex = 0;
-                        } else {
-                            this.currentPlaySongIndex++;
-                        }
-                        PlayMusicByIndex(this.currentPlaySongIndex);
-                        break;
+                    PlayMusicByIndex(this.currentPlaySongIndex);
+                }
+            } else if (id == R.id.music_btn_next) {
+                if (LocalMusicUtils.list != null && LocalMusicUtils.list.size() > 0) {
+                    if (this.currentPlaySongIndex + 1 >= LocalMusicUtils.list.size()) {
+                        this.currentPlaySongIndex = 0;
+                    } else {
+                        this.currentPlaySongIndex++;
                     }
-                    break;
-                case R.id.music_playOrPause /* 2131296563 */:
-                    PlayOrPause();
-                    break;
+                    PlayMusicByIndex(this.currentPlaySongIndex);
+                }
+            } else if (id == R.id.music_playOrPause) {
+                PlayOrPause();
             }
         }
     }

@@ -28,7 +28,7 @@ public class MethodUtils {
     }
 
     private static Method getAccessibleMethodFromSuperclass(Class<?> cls, String str, Class<?>... clsArr) {
-        for (Class<? super Object> superclass = cls.getSuperclass(); superclass != null; superclass = superclass.getSuperclass()) {
+        for (Class<?> superclass = cls.getSuperclass(); superclass != null; superclass = superclass.getSuperclass()) {
             if (Modifier.isPublic(superclass.getModifiers())) {
                 try {
                     return superclass.getMethod(str, clsArr);

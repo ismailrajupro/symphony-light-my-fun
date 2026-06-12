@@ -19,7 +19,7 @@ import java.util.List;
 import org.greenrobot.eventbus.EventBus;
 
 /* JADX INFO: loaded from: classes.dex */
-public class BleListAdapter extends RecyclerView.Adapter<ItemHolder> {
+public class BleListAdapter extends RecyclerView.Adapter<BleListAdapter.ItemHolder> {
     private Context mContext;
     private List<BleListItem> mItems;
 
@@ -88,7 +88,7 @@ public class BleListAdapter extends RecyclerView.Adapter<ItemHolder> {
         return new ItemHolder(LayoutInflater.from(viewGroup.getContext()).inflate(R.layout.layout_ble_item, viewGroup, false));
     }
 
-    class ItemHolder extends RecyclerView.ViewHolder {
+    static class ItemHolder extends RecyclerView.ViewHolder {
         Button con;
         TextView mac;
         TextView name;

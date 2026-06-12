@@ -96,7 +96,7 @@ public abstract class BleLibPermissionBtActivity extends AppCompatActivity {
                 if (i3 == 0) {
                     BleLibPermissionBtActivity.this.mBleWorkerVerify.enableBluetooth();
                 } else if (i3 == 1) {
-                    BleLibPermissionBtActivity.this.mBleWorkerVerify.enableGps(this);
+                    BleLibPermissionBtActivity.this.mBleWorkerVerify.enableGps(BleLibPermissionBtActivity.this);
                 } else {
                     if (i3 != 2) {
                         return;

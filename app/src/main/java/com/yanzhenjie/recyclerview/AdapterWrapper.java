@@ -119,7 +119,7 @@ class AdapterWrapper extends RecyclerView.Adapter<RecyclerView.ViewHolder> {
     }
 
     private Class<?> getSupperClass(Class<?> cls) {
-        Class<? super Object> superclass = cls.getSuperclass();
+        Class<?> superclass = cls.getSuperclass();
         return (superclass == null || superclass.equals(Object.class)) ? cls : getSupperClass(superclass);
     }
 

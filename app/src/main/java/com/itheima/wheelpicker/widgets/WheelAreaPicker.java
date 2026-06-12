@@ -39,21 +39,20 @@ public class WheelAreaPicker extends LinearLayout implements IWheelAreaPicker {
     }
 
     private List<Province> getJsonDataFromAssets(AssetManager assetManager) {
-        Exception e;
-        List<Province> list;
-        ObjectInputStream objectInputStream;
+        List<Province> list = null;
+        ObjectInputStream objectInputStream = null;
         try {
             objectInputStream = new ObjectInputStream(assetManager.open("RegionJsonData.dat"));
             list = (List) objectInputStream.readObject();
-        } catch (Exception e2) {
-            e = e2;
-            list = null;
-        }
-        try {
-            objectInputStream.close();
-        } catch (Exception e3) {
-            e = e3;
+        } catch (Exception e) {
             e.printStackTrace();
+        }
+        if (objectInputStream != null) {
+            try {
+                objectInputStream.close();
+            } catch (Exception e2) {
+                e2.printStackTrace();
+            }
         }
         return list;
     }
