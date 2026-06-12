@@ -1,7 +1,9 @@
 package com.lenzetech.colorful;
 
+import android.Manifest;
 import android.app.AlertDialog;
 import android.content.Intent;
+import android.content.pm.PackageManager;
 import android.os.Build;
 import android.os.Bundle;
 import android.util.Log;
@@ -13,6 +15,7 @@ import android.widget.ImageButton;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 import android.widget.Toast;
+import androidx.core.content.ContextCompat;
 import androidx.drawerlayout.widget.DrawerLayout;
 import androidx.navigation.NavController;
 import androidx.navigation.Navigation;
@@ -73,9 +76,21 @@ public class ColorfulActivity extends BleLibPermissionBtActivity implements View
         if (!EventBus.getDefault().isRegistered(this)) {
             EventBus.getDefault().register(this);
         }
-        MyApplication.getInstance().startScan(true);
+        if (Build.VERSION.SDK_INT < 31 || ContextCompat.checkSelfPermission(this, Manifest.permission.BLUETOOTH_SCAN) == 0) {
+            MyApplication.getInstance().startScan(true);
+        } else {
+            requestPermissions(new String[]{Manifest.permission.BLUETOOTH_SCAN, Manifest.permission.BLUETOOTH_CONNECT, Manifest.permission.ACCESS_FINE_LOCATION}, 100);
+        }
         Log.d("getAllConnectedDevice", "=" + MyApplication.getInstance().bleManager.getAllConnectedDevice().size());
         this.tvBleNum.setText(Integer.toString(MyApplication.getInstance().bleManager.getAllConnectedDevice().size()));
+    }
+
+    @Override
+    public void onRequestPermissionsResult(int i, String[] strArr, int[] iArr) {
+        super.onRequestPermissionsResult(i, strArr, iArr);
+        if (i == 100 && iArr.length > 0 && iArr[0] == 0) {
+            MyApplication.getInstance().startScan(true);
+        }
     }
 
     @Override // androidx.appcompat.app.AppCompatActivity, androidx.fragment.app.FragmentActivity, android.app.Activity

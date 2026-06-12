@@ -30,16 +30,9 @@
         <com.google.android.material.bottomnavigation.BottomNavigationView
             android:id="@+id/nav_view"
             android:background="@color/bottom_nav"
-            android:paddingTop="15dp"
-            android:paddingBottom="20dp"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_alignParentBottom="true"
-            app:itemHorizontalTranslationEnabled="false"
-            app:itemIconTint="@color/selector_color_bottom"
-            app:itemTextColor="@color/selector_color_bottom"
-            app:labelVisibilityMode="labeled"
-            app:menu="@menu/bottom_nav_menu"/>
+            android:layout_alignParentBottom="true"/>
     </RelativeLayout>
     <LinearLayout
         android:layout_gravity="start"
