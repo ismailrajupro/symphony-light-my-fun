@@ -234,6 +234,7 @@ public class ColorfulActivity extends BleLibPermissionBtActivity implements View
         this.llSetPoint = (LinearLayout) findViewById(com.lenzetech.ledcolorful.R.id.ll_set_point);
         this.llAbout = (LinearLayout) findViewById(com.lenzetech.ledcolorful.R.id.ll_about);
         this.navView = (BottomNavigationView) findViewById(com.lenzetech.ledcolorful.R.id.nav_view);
+        this.navView.inflateMenu(com.lenzetech.ledcolorful.R.menu.bottom_nav_menu);
         this.navController = Navigation.findNavController(this, com.lenzetech.ledcolorful.R.id.nav_host_fragment);
         this.ibBlueTooth = (ImageButton) findViewById(com.lenzetech.ledcolorful.R.id.ib_bluetooth);
         this.ibSet = (ImageButton) findViewById(com.lenzetech.ledcolorful.R.id.ib_set);

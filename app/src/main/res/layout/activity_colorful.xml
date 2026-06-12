@@ -32,7 +32,8 @@
             android:background="@color/bottom_nav"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_alignParentBottom="true"/>
+            android:layout_alignParentBottom="true"
+            app:menu="@menu/bottom_nav_menu"/>
     </RelativeLayout>
     <LinearLayout
         android:layout_gravity="start"
