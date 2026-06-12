@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- WheelPicker custom attributes -->
+    <declare-styleable name="WheelPicker">
+        <attr name="wheel_atmospheric" format="boolean" />
+        <attr name="wheel_curtain" format="boolean" />
+        <attr name="wheel_curtain_color" format="color" />
+        <attr name="wheel_curved" format="boolean" />
+        <attr name="wheel_cyclic" format="boolean" />
+        <attr name="wheel_data" format="reference" />
+        <attr name="wheel_indicator" format="boolean" />
+        <attr name="wheel_indicator_color" format="color" />
+        <attr name="wheel_indicator_size" format="dimension" />
+        <attr name="wheel_item_align" format="enum">
+            <enum name="center" value="0" />
+            <enum name="left" value="1" />
+            <enum name="right" value="2" />
+        </attr>
+        <attr name="wheel_item_space" format="dimension" />
+        <attr name="wheel_item_text_color" format="color" />
+        <attr name="wheel_item_text_size" format="dimension" />
+        <attr name="wheel_maximum_width_text" format="string" />
+        <attr name="wheel_maximum_width_text_position" format="integer" />
+        <attr name="wheel_same_width" format="boolean" />
+        <attr name="wheel_selected_item_position" format="integer" />
+        <attr name="wheel_selected_item_text_color" format="color" />
+        <attr name="wheel_visible_item_count" format="integer" />
+    </declare-styleable>
+
+    <!-- Shared attrs -->
+    <attr name="rippleColor" format="color" />
+    <attr name="selectedBackground" format="reference|color" />
+
+    <!-- SegmentedButton custom attributes -->
+    <declare-styleable name="SegmentedButton">
+        <attr name="drawable" format="reference" />
+        <attr name="drawableGravity" format="integer" />
+        <attr name="drawableHeight" format="dimension" />
+        <attr name="drawablePadding" format="dimension" />
+        <attr name="drawableTint" format="color" />
+        <attr name="drawableWidth" format="dimension" />
+        <attr name="linesCount" format="integer" />
+        <attr name="rippleColor" />
+        <attr name="rounded" format="boolean" />
+        <attr name="selectedBackground" />
+        <attr name="selectedDrawableTint" format="color" />
+        <attr name="selectedTextColor" format="color" />
+        <attr name="selectedTextStyle" format="integer" />
+        <attr name="text" format="string" />
+        <attr name="textColor" format="color" />
+        <attr name="textSize" format="dimension" />
+        <attr name="textStyle" format="integer" />
+    </declare-styleable>
+
+    <!-- SegmentedButtonGroup custom attributes -->
+    <declare-styleable name="SegmentedButtonGroup">
+        <attr name="borderColor" format="color" />
+        <attr name="borderDashGap" format="dimension" />
+        <attr name="borderDashWidth" format="dimension" />
+        <attr name="borderWidth" format="dimension" />
+        <attr name="divider" format="reference" />
+        <attr name="dividerPadding" format="dimension" />
+        <attr name="dividerRadius" format="dimension" />
+        <attr name="dividerWidth" format="dimension" />
+        <attr name="draggable" format="boolean" />
+        <attr name="position" format="integer" />
+        <attr name="radius" format="dimension" />
+        <attr name="ripple" format="boolean" />
+        <attr name="rippleColor" />
+        <attr name="selectedBackground" />
+        <attr name="selectedBorderColor" format="color" />
+        <attr name="selectedBorderDashGap" format="dimension" />
+        <attr name="selectedBorderDashWidth" format="dimension" />
+        <attr name="selectedBorderWidth" format="dimension" />
+        <attr name="selectedButtonRadius" format="dimension" />
+        <attr name="selectionAnimationDuration" format="integer" />
+        <attr name="selectionAnimationInterpolator" format="enum">
+            <enum name="none" value="-1" />
+            <enum name="fastOutSlowIn" value="0" />
+            <enum name="bounce" value="1" />
+            <enum name="linear" value="2" />
+            <enum name="decelerate" value="3" />
+            <enum name="cycle" value="4" />
+            <enum name="anticipate" value="5" />
+            <enum name="accelerateDecelerate" value="6" />
+            <enum name="accelerate" value="7" />
+            <enum name="anticipateOvershoot" value="8" />
+            <enum name="fastOutLinearIn" value="9" />
+            <enum name="linearOutSlowIn" value="10" />
+            <enum name="overshoot" value="11" />
+        </attr>
+    </declare-styleable>
+
+    <!-- PulsatingLayout custom attributes -->
+    <declare-styleable name="PulsatingLayout">
+        <attr name="pr_color" format="color" />
+        <attr name="pr_duration" format="integer" />
+        <attr name="pr_radius" format="dimension" />
+        <attr name="pr_rippleAmount" format="integer" />
+        <attr name="pr_scale" format="float" />
+        <attr name="pr_strokeWidth" format="dimension" />
+        <attr name="pr_type" format="enum">
+            <enum name="fill" value="0" />
+            <enum name="stroke" value="1" />
+        </attr>
+    </declare-styleable>
+
+    <!-- LSwitch BaseSwitch custom attributes -->
+    <declare-styleable name="BaseSwitch">
+        <attr name="animator_duration" format="integer" />
+        <attr name="checked" format="boolean" />
+        <attr name="text_color_off" format="color" />
+        <attr name="text_color_on" format="color" />
+        <attr name="text_off" format="string" />
+        <attr name="text_on" format="string" />
+        <attr name="text_show" format="boolean" />
+        <attr name="text_size_off" format="dimension" />
+        <attr name="text_size_on" format="dimension" />
+        <attr name="thumb_color_off" format="color" />
+        <attr name="thumb_color_on" format="color" />
+        <attr name="track_color_off" format="color" />
+        <attr name="track_color_on" format="color" />
+    </declare-styleable>
+
+    <!-- LSwitch custom attributes -->
+    <declare-styleable name="LSwitch">
+        <attr name="thumb_height" format="dimension" />
+        <attr name="thumb_radius" format="dimension" />
+        <attr name="thumb_width" format="dimension" />
+        <attr name="track_height" format="dimension" />
+        <attr name="track_radius" format="dimension" />
+    </declare-styleable>
+
+    <!-- SwipeRecyclerView SwipeMenuLayout custom attributes -->
+    <declare-styleable name="SwipeMenuLayout">
+        <attr name="contentViewId" format="reference" />
+        <attr name="leftViewId" format="reference" />
+        <attr name="rightViewId" format="reference" />
+    </declare-styleable>
+</resources>

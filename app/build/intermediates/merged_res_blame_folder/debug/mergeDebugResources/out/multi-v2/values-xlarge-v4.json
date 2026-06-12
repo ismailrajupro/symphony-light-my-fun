@@ -1,0 +1,36 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.lenzetech.ledcolorful.app-mergeDebugResources-49:/values-xlarge-v4/values-xlarge-v4.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\User\\.gradle\\caches\\transforms-3\\5276265ca4f4f698fca5323ceb023b11\\transformed\\appcompat-1.6.1\\res\\values-xlarge-v4\\values-xlarge-v4.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,126",
+                        "endColumns": "70,70",
+                        "endOffsets": "121,192"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\User\\Documents\\PROJECT ANDROID\\symphonylight-decompile\\AndroidProject\\app\\src\\main\\res\\values-xlarge\\dimens.xml",
+                    "from": {
+                        "startLines": "2,3,4,5",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "57,117,177,235",
+                        "endColumns": "58,58,56,56",
+                        "endOffsets": "111,171,229,287"
+                    },
+                    "to": {
+                        "startLines": "4,5,6,7",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "197,256,315,372",
+                        "endColumns": "58,58,56,56",
+                        "endOffsets": "251,310,367,424"
+                    }
+                }
+            ]
+        }
+    ]
+}

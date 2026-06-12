@@ -1,0 +1,54 @@
+com.lenzetech.ledcolorful.app-material-1.11.0-0 C:\Users\User\.gradle\caches\transforms-3\09c93babe2c7c64f58d56d0d311125a5\transformed\material-1.11.0\res
+com.lenzetech.ledcolorful.app-lifecycle-livedata-core-2.7.0-1 C:\Users\User\.gradle\caches\transforms-3\0ee8fe83db59f1becc57f3ef038bcdee\transformed\lifecycle-livedata-core-2.7.0\res
+com.lenzetech.ledcolorful.app-navigation-runtime-2.7.5-2 C:\Users\User\.gradle\caches\transforms-3\0f6e039c56c8b7ccc2de18a8d1ddf99d\transformed\navigation-runtime-2.7.5\res
+com.lenzetech.ledcolorful.app-room-runtime-2.6.1-3 C:\Users\User\.gradle\caches\transforms-3\17a4ad196935e47a1a3a825dab795ab7\transformed\room-runtime-2.6.1\res
+com.lenzetech.ledcolorful.app-recyclerview-1.3.2-4 C:\Users\User\.gradle\caches\transforms-3\181a5cf731ae6747efd0f63fcd922807\transformed\recyclerview-1.3.2\res
+com.lenzetech.ledcolorful.app-activity-1.8.0-5 C:\Users\User\.gradle\caches\transforms-3\1bce38758d4967f7b21b33640179eb7b\transformed\activity-1.8.0\res
+com.lenzetech.ledcolorful.app-transition-1.4.1-6 C:\Users\User\.gradle\caches\transforms-3\1c5b4230392eae4b354d5c289f2551ea\transformed\transition-1.4.1\res
+com.lenzetech.ledcolorful.app-coordinatorlayout-1.1.0-7 C:\Users\User\.gradle\caches\transforms-3\1e2623c85f7bef36850c8ff910086a6f\transformed\coordinatorlayout-1.1.0\res
+com.lenzetech.ledcolorful.app-navigation-ui-ktx-2.7.5-8 C:\Users\User\.gradle\caches\transforms-3\1f2114e8cffaa5d8ae862b4ad10f141b\transformed\navigation-ui-ktx-2.7.5\res
+com.lenzetech.ledcolorful.app-emoji2-1.2.0-9 C:\Users\User\.gradle\caches\transforms-3\20967b734b3a95b4601b144e2f45e4fd\transformed\emoji2-1.2.0\res
+com.lenzetech.ledcolorful.app-activity-ktx-1.8.0-10 C:\Users\User\.gradle\caches\transforms-3\2b6cd9d40058fe33d1b07989e74b8082\transformed\activity-ktx-1.8.0\res
+com.lenzetech.ledcolorful.app-fragment-ktx-1.6.2-11 C:\Users\User\.gradle\caches\transforms-3\2d9280065ec5b4920dc03a030500e850\transformed\fragment-ktx-1.6.2\res
+com.lenzetech.ledcolorful.app-sqlite-framework-2.4.0-12 C:\Users\User\.gradle\caches\transforms-3\31c5fdb7a2e0c10e1a50db1d4283a4ed\transformed\sqlite-framework-2.4.0\res
+com.lenzetech.ledcolorful.app-lifecycle-process-2.7.0-13 C:\Users\User\.gradle\caches\transforms-3\365c6cc92bb8f7419901bd16f7a3a3e2\transformed\lifecycle-process-2.7.0\res
+com.lenzetech.ledcolorful.app-savedstate-1.2.1-14 C:\Users\User\.gradle\caches\transforms-3\37a6cf88ca76e962ea3a153253077f7e\transformed\savedstate-1.2.1\res
+com.lenzetech.ledcolorful.app-navigation-ui-2.7.5-15 C:\Users\User\.gradle\caches\transforms-3\3b1993d1e6881a634e49e1fe27135f22\transformed\navigation-ui-2.7.5\res
+com.lenzetech.ledcolorful.app-core-ktx-1.12.0-16 C:\Users\User\.gradle\caches\transforms-3\3e1505490d3c2a41ceb98a574c7fe43c\transformed\core-ktx-1.12.0\res
+com.lenzetech.ledcolorful.app-profileinstaller-1.3.0-17 C:\Users\User\.gradle\caches\transforms-3\443809cc52cb5ac61185a11b1637e14d\transformed\profileinstaller-1.3.0\res
+com.lenzetech.ledcolorful.app-appcompat-1.6.1-18 C:\Users\User\.gradle\caches\transforms-3\5276265ca4f4f698fca5323ceb023b11\transformed\appcompat-1.6.1\res
+com.lenzetech.ledcolorful.app-emoji2-views-helper-1.2.0-19 C:\Users\User\.gradle\caches\transforms-3\6124a01aaf909fe594faa4f0cd054a14\transformed\emoji2-views-helper-1.2.0\res
+com.lenzetech.ledcolorful.app-constraintlayout-2.1.4-20 C:\Users\User\.gradle\caches\transforms-3\62d025c5dd11e7805913e65ff43eb2ea\transformed\constraintlayout-2.1.4\res
+com.lenzetech.ledcolorful.app-lifecycle-livedata-2.7.0-21 C:\Users\User\.gradle\caches\transforms-3\74761b41322298da7d1a0d106eb7297d\transformed\lifecycle-livedata-2.7.0\res
+com.lenzetech.ledcolorful.app-cardview-1.0.0-22 C:\Users\User\.gradle\caches\transforms-3\7b5b647ed12abf47c6f8c2e09b52eeb5\transformed\cardview-1.0.0\res
+com.lenzetech.ledcolorful.app-fragment-1.6.2-23 C:\Users\User\.gradle\caches\transforms-3\82baf20cbaceddcf687a812746427a55\transformed\fragment-1.6.2\res
+com.lenzetech.ledcolorful.app-lifecycle-runtime-ktx-2.7.0-24 C:\Users\User\.gradle\caches\transforms-3\864796f879cd8af75367660353a0de31\transformed\lifecycle-runtime-ktx-2.7.0\res
+com.lenzetech.ledcolorful.app-window-1.0.0-25 C:\Users\User\.gradle\caches\transforms-3\86bb45bd2d1dfe453be2b4b36f2a853c\transformed\window-1.0.0\res
+com.lenzetech.ledcolorful.app-navigation-common-ktx-2.7.5-26 C:\Users\User\.gradle\caches\transforms-3\893081cbe5e6b9686db5f2e757124dd8\transformed\navigation-common-ktx-2.7.5\res
+com.lenzetech.ledcolorful.app-slidingpanelayout-1.2.0-27 C:\Users\User\.gradle\caches\transforms-3\8de1dbbf3b7b569ace907f25429563bc\transformed\slidingpanelayout-1.2.0\res
+com.lenzetech.ledcolorful.app-lifecycle-runtime-2.7.0-28 C:\Users\User\.gradle\caches\transforms-3\8f838fadf093c712928c678a73c56f1b\transformed\lifecycle-runtime-2.7.0\res
+com.lenzetech.ledcolorful.app-core-1.12.0-29 C:\Users\User\.gradle\caches\transforms-3\9d3ed125108ddb49e4f700e1dbc98ef3\transformed\core-1.12.0\res
+com.lenzetech.ledcolorful.app-savedstate-ktx-1.2.1-30 C:\Users\User\.gradle\caches\transforms-3\a591c940634de6beb2733ee51ece2b14\transformed\savedstate-ktx-1.2.1\res
+com.lenzetech.ledcolorful.app-lifecycle-viewmodel-2.7.0-31 C:\Users\User\.gradle\caches\transforms-3\aa7c9712a0f425efe44697fa94e64457\transformed\lifecycle-viewmodel-2.7.0\res
+com.lenzetech.ledcolorful.app-customview-poolingcontainer-1.0.0-32 C:\Users\User\.gradle\caches\transforms-3\afff4439419cf0793862a5889a0df19f\transformed\customview-poolingcontainer-1.0.0\res
+com.lenzetech.ledcolorful.app-navigation-common-2.7.5-33 C:\Users\User\.gradle\caches\transforms-3\b285d23e0c681a20016fd0deaebfa0ea\transformed\navigation-common-2.7.5\res
+com.lenzetech.ledcolorful.app-navigation-runtime-ktx-2.7.5-34 C:\Users\User\.gradle\caches\transforms-3\b597fa940daaf2192eed124a13de0c42\transformed\navigation-runtime-ktx-2.7.5\res
+com.lenzetech.ledcolorful.app-viewpager2-1.1.0-beta02-35 C:\Users\User\.gradle\caches\transforms-3\bae6816b5eccac31a16ba06779c105a7\transformed\viewpager2-1.1.0-beta02\res
+com.lenzetech.ledcolorful.app-appcompat-resources-1.6.1-36 C:\Users\User\.gradle\caches\transforms-3\c3e3172c8bfdf0c744be1e808f73ac12\transformed\appcompat-resources-1.6.1\res
+com.lenzetech.ledcolorful.app-annotation-experimental-1.3.0-37 C:\Users\User\.gradle\caches\transforms-3\d2c309b317e4d609194c231c12ec169a\transformed\annotation-experimental-1.3.0\res
+com.lenzetech.ledcolorful.app-core-runtime-2.2.0-38 C:\Users\User\.gradle\caches\transforms-3\d57b07a25272d3cebd4846e040c11494\transformed\core-runtime-2.2.0\res
+com.lenzetech.ledcolorful.app-startup-runtime-1.1.1-39 C:\Users\User\.gradle\caches\transforms-3\d9caffcbd11bffaa8f55cd8d7666267f\transformed\startup-runtime-1.1.1\res
+com.lenzetech.ledcolorful.app-lifecycle-viewmodel-savedstate-2.7.0-40 C:\Users\User\.gradle\caches\transforms-3\dbabd9e43209cca1e7fae404c55632ea\transformed\lifecycle-viewmodel-savedstate-2.7.0\res
+com.lenzetech.ledcolorful.app-lifecycle-livedata-core-ktx-2.7.0-41 C:\Users\User\.gradle\caches\transforms-3\e6d0e300c80764d57fd8c41bd8794ad1\transformed\lifecycle-livedata-core-ktx-2.7.0\res
+com.lenzetech.ledcolorful.app-drawerlayout-1.2.0-42 C:\Users\User\.gradle\caches\transforms-3\eaae5d0898ab9e4e686a5b01b3f4d194\transformed\drawerlayout-1.2.0\res
+com.lenzetech.ledcolorful.app-lifecycle-viewmodel-ktx-2.7.0-43 C:\Users\User\.gradle\caches\transforms-3\ebf04e51879673422d1affc1ab1e95fa\transformed\lifecycle-viewmodel-ktx-2.7.0\res
+com.lenzetech.ledcolorful.app-sqlite-2.4.0-44 C:\Users\User\.gradle\caches\transforms-3\f052e1c0df7a0fa2c6b297cae5b4fd40\transformed\sqlite-2.4.0\res
+com.lenzetech.ledcolorful.app-navigation-fragment-2.7.5-45 C:\Users\User\.gradle\caches\transforms-3\f0abddd28cbfaded400d1464fcee5548\transformed\navigation-fragment-2.7.5\res
+com.lenzetech.ledcolorful.app-navigation-fragment-ktx-2.7.5-46 C:\Users\User\.gradle\caches\transforms-3\ff17a9e2821d710c64244363beeb2681\transformed\navigation-fragment-ktx-2.7.5\res
+com.lenzetech.ledcolorful.app-pngs-47 C:\Users\User\Documents\PROJECT ANDROID\symphonylight-decompile\AndroidProject\app\build\generated\res\pngs\debug
+com.lenzetech.ledcolorful.app-resValues-48 C:\Users\User\Documents\PROJECT ANDROID\symphonylight-decompile\AndroidProject\app\build\generated\res\resValues\debug
+com.lenzetech.ledcolorful.app-mergeDebugResources-49 C:\Users\User\Documents\PROJECT ANDROID\symphonylight-decompile\AndroidProject\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir
+com.lenzetech.ledcolorful.app-mergeDebugResources-50 C:\Users\User\Documents\PROJECT ANDROID\symphonylight-decompile\AndroidProject\app\build\intermediates\incremental\debug\mergeDebugResources\stripped.dir
+com.lenzetech.ledcolorful.app-debug-51 C:\Users\User\Documents\PROJECT ANDROID\symphonylight-decompile\AndroidProject\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.lenzetech.ledcolorful.app-debug-52 C:\Users\User\Documents\PROJECT ANDROID\symphonylight-decompile\AndroidProject\app\src\debug\res
+com.lenzetech.ledcolorful.app-main-53 C:\Users\User\Documents\PROJECT ANDROID\symphonylight-decompile\AndroidProject\app\src\main\res

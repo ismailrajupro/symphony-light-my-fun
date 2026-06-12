@@ -1,0 +1,26 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.lenzetech.ledcolorful.app-mergeDebugResources-49:/values-h720dp-v13/values-h720dp-v13.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\User\\Documents\\PROJECT ANDROID\\symphonylight-decompile\\AndroidProject\\app\\src\\main\\res\\values-h720dp\\dimens.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "57",
+                        "endColumns": "65",
+                        "endOffsets": "118"
+                    },
+                    "to": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "65",
+                        "endOffsets": "116"
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,2126 @@
+[
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/anim-v21_mtrl_bottom_sheet_slide_out.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/anim-v21/mtrl_bottom_sheet_slide_out.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable_design_bottom_navigation_item_background.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/drawable/design_bottom_navigation_item_background.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout-v22_layout_ble.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout-v22/layout_ble.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout-v22_layout_set.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout-v22/layout_set.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_bottom_nav_colored_item_tint.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_bottom_nav_colored_item_tint.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/interpolator-v21_mtrl_fast_out_linear_in.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/interpolator-v21/mtrl_fast_out_linear_in.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-anydpi-v21_mtrl_ic_error.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-anydpi-v21/mtrl_ic_error.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_layout_dialog_time.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/layout_dialog_time.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-ldpi_btn_radio_off_mtrl.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-ldpi/btn_radio_off_mtrl.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_btn_ripple_color.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_btn_ripple_color.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_bottom_nav_item_tint.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_bottom_nav_item_tint.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/animator_mtrl_extended_fab_change_size_motion_spec.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/animator/mtrl_extended_fab_change_size_motion_spec.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout-v21_notification_action_tombstone.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout-v21/notification_action_tombstone.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-mdpi_btn_checkbox_checked_mtrl.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-mdpi/btn_checkbox_checked_mtrl.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout-v22_layout_instruct.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout-v22/layout_instruct.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_mtrl_picker_fullscreen.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/mtrl_picker_fullscreen.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/anim_btn_checkbox_to_checked_box_inner_merged_animation.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/anim/btn_checkbox_to_checked_box_inner_merged_animation.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/anim_fragment_close_enter.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/anim/fragment_close_enter.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxhdpi_btn_checkbox_unchecked_mtrl.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxhdpi/btn_checkbox_unchecked_mtrl.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout-v21_notification_action.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout-v21/notification_action.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/interpolator_fast_out_slow_in.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/interpolator/fast_out_slow_in.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-anydpi-v21_material_ic_calendar_black_24dp.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-anydpi-v21/material_ic_calendar_black_24dp.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_design_text_input_end_icon.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/design_text_input_end_icon.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_selector_color_bottom.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/selector_color_bottom.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-v21_notification_action_background.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/drawable-v21/notification_action_background.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-hdpi_material_ic_menu_arrow_up_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-hdpi/material_ic_menu_arrow_up_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_layout_instruct.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/layout_instruct.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_mtrl_picker_header_toggle.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/mtrl_picker_header_toggle.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_design_bottom_navigation_item.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/design_bottom_navigation_item.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-mdpi_ic_mtrl_chip_close_circle.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-mdpi/ic_mtrl_chip_close_circle.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_filled_stroke_color.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_filled_stroke_color.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-anydpi-v21_mtrl_ic_cancel.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-anydpi-v21/mtrl_ic_cancel.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_notification_template_part_chronometer.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/notification_template_part_chronometer.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-mdpi_ic_music.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-mdpi/ic_music.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/anim_btn_checkbox_to_unchecked_icon_null_animation.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/anim/btn_checkbox_to_unchecked_icon_null_animation.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xhdpi_mtrl_ic_error.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xhdpi/mtrl_ic_error.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_support_simple_spinner_dropdown_item.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/support_simple_spinner_dropdown_item.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_design_navigation_item_subheader.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/design_navigation_item_subheader.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable_mtrl_tabs_default_indicator.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/drawable/mtrl_tabs_default_indicator.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_material_on_primary_emphasis_medium.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/material_on_primary_emphasis_medium.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable_style_frame.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/drawable/style_frame.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_fragment_music.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/fragment_music.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxhdpi_mtrl_ic_cancel.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxhdpi/mtrl_ic_cancel.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_chip_ripple_color.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_chip_ripple_color.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_material_slider_active_track_color.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/material_slider_active_track_color.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-ldpi_material_ic_clear_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-ldpi/material_ic_clear_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/anim_btn_radio_to_off_mtrl_dot_group_animation.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/anim/btn_radio_to_off_mtrl_dot_group_animation.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_tabs_icon_color_selector.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_tabs_icon_color_selector.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_material_on_surface_emphasis_medium.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/material_on_surface_emphasis_medium.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable_notification_bg.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/drawable/notification_bg.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxhdpi_ic_launcher_background.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxhdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-hdpi_ic_launcher_foreground.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-hdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xhdpi_btn_radio_off_mtrl.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xhdpi/btn_radio_off_mtrl.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_outlined_stroke_color.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_outlined_stroke_color.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_ic_hook.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/ic_hook.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxhdpi_material_ic_keyboard_arrow_right_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxhdpi/material_ic_keyboard_arrow_right_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/animator_mtrl_fab_hide_motion_spec.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/animator/mtrl_fab_hide_motion_spec.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/anim_btn_radio_to_off_mtrl_ring_outer_animation.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/anim/btn_radio_to_off_mtrl_ring_outer_animation.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxhdpi_btn_radio_on_mtrl.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxhdpi/btn_radio_on_mtrl.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_design_text_input_start_icon.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/design_text_input_start_icon.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/animator_design_fab_hide_motion_spec.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/animator/design_fab_hide_motion_spec.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_design_menu_item_action_area.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/design_menu_item_action_area.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_test_chip_zero_corner_radius.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/test_chip_zero_corner_radius.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_on_primary_text_btn_text_color_selector.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_on_primary_text_btn_text_color_selector.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/animator_nav_default_enter_anim.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/animator/nav_default_enter_anim.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_activity_about.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/activity_about.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_btn_colors_02.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/btn_colors_02.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_text_view_with_line_height_from_layout.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/text_view_with_line_height_from_layout.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-hdpi_ic_mtrl_chip_checked_circle.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-hdpi/ic_mtrl_chip_checked_circle.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xhdpi_ic_music.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xhdpi/ic_music.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xhdpi_icon_mode.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xhdpi/icon_mode.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_app_logo.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/app_logo.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_icon_mode.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/icon_mode.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_notification_action_tombstone.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/notification_action_tombstone.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout-v22_dialog_set_point.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout-v22/dialog_set_point.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-mdpi_btn_checkbox_unchecked_mtrl.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-mdpi/btn_checkbox_unchecked_mtrl.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_test_design_radiobutton.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/test_design_radiobutton.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_design_layout_tab_text.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/design_layout_tab_text.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/navigation_colorful_navigation.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/navigation/colorful_navigation.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_choice_chip_ripple_color.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_choice_chip_ripple_color.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-mdpi_ic_mtrl_checked_circle.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-mdpi/ic_mtrl_checked_circle.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xhdpi_material_ic_calendar_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xhdpi/material_ic_calendar_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xhdpi_ic_mtrl_chip_close_circle.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xhdpi/ic_mtrl_chip_close_circle.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_mtrl_calendar_month_labeled.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/mtrl_calendar_month_labeled.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-mdpi_icon_mode.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-mdpi/icon_mode.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-anydpi-v21_material_ic_keyboard_arrow_left_black_24dp.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-anydpi-v21/material_ic_keyboard_arrow_left_black_24dp.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_chip_text_color.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_chip_text_color.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_mtrl_layout_snackbar.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/mtrl_layout_snackbar.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/anim_btn_radio_to_off_mtrl_ring_outer_path_animation.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/anim/btn_radio_to_off_mtrl_ring_outer_path_animation.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout-v22_layout_dialog_time.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout-v22/layout_dialog_time.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxhdpi_btn_radio_off_mtrl.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxhdpi/btn_radio_off_mtrl.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_btn_stroke_color_selector.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_btn_stroke_color_selector.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_ic_play.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/ic_play.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/animator_mtrl_fab_transformation_sheet_collapse_spec.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/animator/mtrl_fab_transformation_sheet_collapse_spec.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable_design_password_eye.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/drawable/design_password_eye.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxxhdpi_btn_radio_off_mtrl.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxxhdpi/btn_radio_off_mtrl.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/interpolator-v21_mtrl_fast_out_slow_in.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/interpolator-v21/mtrl_fast_out_slow_in.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_btn_colors_04.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/btn_colors_04.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-mdpi_material_ic_keyboard_arrow_left_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-mdpi/material_ic_keyboard_arrow_left_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/anim_nav_default_pop_enter_anim.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/anim/nav_default_pop_enter_anim.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-anydpi-v21_btn_radio_on_mtrl.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-anydpi-v21/btn_radio_on_mtrl.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_tabs_ripple_color.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_tabs_ripple_color.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable_style_btn_connected.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/drawable/style_btn_connected.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/animator_mtrl_fab_show_motion_spec.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/animator/mtrl_fab_show_motion_spec.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable_style_frame_edit.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/drawable/style_frame_edit.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxxhdpi_btn_checkbox_checked_mtrl.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxxhdpi/btn_checkbox_checked_mtrl.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxxhdpi_material_ic_keyboard_arrow_left_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxxhdpi/material_ic_keyboard_arrow_left_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_design_box_stroke_color.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/design_box_stroke_color.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/animator_mtrl_btn_unelevated_state_list_anim.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/animator/mtrl_btn_unelevated_state_list_anim.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_x_recycler_view_item.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/x_recycler_view_item.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xhdpi_ic_launcher_background.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xhdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxxhdpi_icon_color.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxxhdpi/icon_color.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/interpolator_mtrl_fast_out_slow_in.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/interpolator/mtrl_fast_out_slow_in.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/interpolator_btn_checkbox_unchecked_mtrl_animation_interpolator_0.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/interpolator/btn_checkbox_unchecked_mtrl_animation_interpolator_0.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-ldpi_ic_launcher_background.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-ldpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_material_on_surface_disabled.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/material_on_surface_disabled.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_custom_dialog.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/custom_dialog.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-mdpi_material_ic_menu_arrow_up_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-mdpi/material_ic_menu_arrow_up_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable_btn_checkbox_checked_to_unchecked_mtrl_animation.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/drawable/btn_checkbox_checked_to_unchecked_mtrl_animation.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_tabs_legacy_text_color_selector.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_tabs_legacy_text_color_selector.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxhdpi_ic_mtrl_checked_circle.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxhdpi/ic_mtrl_checked_circle.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xhdpi_mtrl_ic_arrow_drop_up.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xhdpi/mtrl_ic_arrow_drop_up.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_brightness.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/brightness.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-hdpi_mtrl_ic_error.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-hdpi/mtrl_ic_error.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_text_view_with_theme_line_height.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/text_view_with_theme_line_height.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable_btn_radio_on_to_off_mtrl_animation.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/drawable/btn_radio_on_to_off_mtrl_animation.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_design_icon_tint.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/design_icon_tint.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-anydpi-v21_material_ic_edit_black_24dp.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-anydpi-v21/material_ic_edit_black_24dp.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_mtrl_calendar_day_of_week.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/mtrl_calendar_day_of_week.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_mtrl_picker_header_title_text.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/mtrl_picker_header_title_text.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout-v21_notification_template_custom_big.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout-v21/notification_template_custom_big.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable_style_btn_disconnect.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/drawable/style_btn_disconnect.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-mdpi_icon_mic.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-mdpi/icon_mic.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-hdpi_btn_checkbox_unchecked_mtrl.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-hdpi/btn_checkbox_unchecked_mtrl.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxxhdpi_material_ic_calendar_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxxhdpi/material_ic_calendar_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-v24__ic_launcher_foreground__0_res_0x7f080006.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/drawable-v24/_ic_launcher_foreground__0_res_0x7f080006.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-ldpi_ic_launcher_foreground.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-ldpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/anim_translate_dialog_in.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/anim/translate_dialog_in.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable_notification_bg_low.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/drawable/notification_bg_low.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_ic_song_check.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/ic_song_check.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/anim-v21_design_bottom_sheet_slide_in.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/anim-v21/design_bottom_sheet_slide_in.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/interpolator-v21_mtrl_linear_out_slow_in.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/interpolator-v21/mtrl_linear_out_slow_in.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_mtrl_calendar_day.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/mtrl_calendar_day.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_switch_thumb_material_light.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/switch_thumb_material_light.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xhdpi_material_ic_keyboard_arrow_right_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xhdpi/material_ic_keyboard_arrow_right_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_filled_background_color.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_filled_background_color.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/anim_nav_default_pop_exit_anim.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/anim/nav_default_pop_exit_anim.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable_style_checkbox_light.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/drawable/style_checkbox_light.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable_mtrl_popupmenu_background.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/drawable/mtrl_popupmenu_background.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxhdpi_material_ic_clear_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxhdpi/material_ic_clear_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xhdpi_material_ic_menu_arrow_up_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xhdpi/material_ic_menu_arrow_up_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_mtrl_picker_header_dialog.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/mtrl_picker_header_dialog.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable_navigation_empty_icon.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/drawable/navigation_empty_icon.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xhdpi_material_ic_clear_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xhdpi/material_ic_clear_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-anydpi-v21_btn_checkbox_unchecked_mtrl.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-anydpi-v21/btn_checkbox_unchecked_mtrl.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable_test_custom_background.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/drawable/test_custom_background.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_mtrl_calendar_horizontal.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/mtrl_calendar_horizontal.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_material_on_surface_stroke.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/material_on_surface_stroke.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_material_on_background_disabled.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/material_on_background_disabled.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/anim_fragment_open_exit.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/anim/fragment_open_exit.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_activity_colorful.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/activity_colorful.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-ldpi_material_ic_keyboard_arrow_left_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-ldpi/material_ic_keyboard_arrow_left_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-hdpi_icon_mic.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-hdpi/icon_mic.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-ldpi_ic_music.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-ldpi/ic_music.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_ic_pause.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/ic_pause.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_navigation_item_background_color.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_navigation_item_background_color.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/interpolator_btn_checkbox_checked_mtrl_animation_interpolator_0.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/interpolator/btn_checkbox_checked_mtrl_animation_interpolator_0.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-hdpi_ic_mtrl_chip_close_circle.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-hdpi/ic_mtrl_chip_close_circle.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_checkbox_themeable_attribute_color.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/checkbox_themeable_attribute_color.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_x_recycler_view_load_more.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/x_recycler_view_load_more.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_navigation_item_icon_tint.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_navigation_item_icon_tint.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xhdpi_btn_radio_on_mtrl.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xhdpi/btn_radio_on_mtrl.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable_notification_icon_background.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/drawable/notification_icon_background.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/animator_nav_default_pop_exit_anim.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/animator/nav_default_pop_exit_anim.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/animator_mtrl_extended_fab_hide_motion_spec.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/animator/mtrl_extended_fab_hide_motion_spec.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout-sw600dp_mtrl_layout_snackbar.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout-sw600dp/mtrl_layout_snackbar.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xhdpi_icon_music.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xhdpi/icon_music.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_ic_forward.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/ic_forward.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/anim_fragment_fade_exit.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/anim/fragment_fade_exit.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_design_layout_tab_icon.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/design_layout_tab_icon.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/anim_btn_radio_to_on_mtrl_ring_outer_path_animation.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/anim/btn_radio_to_on_mtrl_ring_outer_path_animation.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_design_navigation_menu.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/design_navigation_menu.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_notification_template_icon_group.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/notification_template_icon_group.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_text_view_with_line_height_from_appearance.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/text_view_with_line_height_from_appearance.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxxhdpi_material_ic_keyboard_arrow_right_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxxhdpi/material_ic_keyboard_arrow_right_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout-v21_test_toolbar_elevation.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout-v21/test_toolbar_elevation.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/anim_design_snackbar_out.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/anim/design_snackbar_out.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xhdpi_material_ic_keyboard_arrow_left_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xhdpi/material_ic_keyboard_arrow_left_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-hdpi_ic_launcher_foreground.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-hdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_ic_fun_color.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/ic_fun_color.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxxhdpi_mtrl_ic_arrow_drop_up.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxxhdpi/mtrl_ic_arrow_drop_up.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxhdpi_material_ic_edit_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxhdpi/material_ic_edit_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-hdpi_material_ic_menu_arrow_down_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-hdpi/material_ic_menu_arrow_down_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_material_slider_inactive_tick_marks_color.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/material_slider_inactive_tick_marks_color.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_material_on_surface_emphasis_high_type.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/material_on_surface_emphasis_high_type.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xhdpi_ic_mtrl_checked_circle.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xhdpi/ic_mtrl_checked_circle.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_notification_action.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/notification_action.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xhdpi_mtrl_ic_arrow_drop_down.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xhdpi/mtrl_ic_arrow_drop_down.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-anydpi-v21_ic_mtrl_chip_checked_circle.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-anydpi-v21/ic_mtrl_chip_checked_circle.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-mdpi_ic_launcher_foreground.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-mdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-hdpi_icon_timer.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-hdpi/icon_timer.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-hdpi_btn_radio_off_mtrl.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-hdpi/btn_radio_off_mtrl.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_ic_mic.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/ic_mic.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/anim_nav_default_exit_anim.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/anim/nav_default_exit_anim.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_text_view_without_line_height.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/text_view_without_line_height.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_layout_ble.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/layout_ble.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_switch_thumb_material_dark.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/switch_thumb_material_dark.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_material_on_primary_emphasis_high_type.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/material_on_primary_emphasis_high_type.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_button_color.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/button_color.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxxhdpi_ic_mtrl_chip_checked_black.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxxhdpi/ic_mtrl_chip_checked_black.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-anydpi-v21_ic_mtrl_chip_close_circle.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-anydpi-v21/ic_mtrl_chip_close_circle.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_layout_ble_item.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/layout_ble_item.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-ldpi_mtrl_ic_arrow_drop_down.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-ldpi/mtrl_ic_arrow_drop_down.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_mtrl_calendar_vertical.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/mtrl_calendar_vertical.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/anim_mtrl_card_lowers_interpolator.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/anim/mtrl_card_lowers_interpolator.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/interpolator_mtrl_linear_out_slow_in.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/interpolator/mtrl_linear_out_slow_in.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout-v22_fragment_mode_colorful.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout-v22/fragment_mode_colorful.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxhdpi_material_ic_keyboard_arrow_left_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxhdpi/material_ic_keyboard_arrow_left_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-mdpi_mtrl_ic_arrow_drop_up.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-mdpi/mtrl_ic_arrow_drop_up.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_select_dialog_multichoice_material.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/select_dialog_multichoice_material.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xhdpi_material_ic_menu_arrow_down_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xhdpi/material_ic_menu_arrow_down_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-hdpi_ic_mtrl_chip_checked_black.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-hdpi/ic_mtrl_chip_checked_black.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-anydpi-v21_mtrl_ic_arrow_drop_down.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-anydpi-v21/mtrl_ic_arrow_drop_down.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxxhdpi_icon_mode.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxxhdpi/icon_mode.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_ic_bt_off.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/ic_bt_off.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout-v26_mtrl_calendar_month.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout-v26/mtrl_calendar_month.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/interpolator_mtrl_fast_out_linear_in.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/interpolator/mtrl_fast_out_linear_in.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout-sw600dp_design_layout_snackbar.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout-sw600dp/design_layout_snackbar.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxhdpi_mtrl_ic_error.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxhdpi/mtrl_ic_error.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xhdpi_icon_mic.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xhdpi/icon_mic.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout-v22_mtrl_alert_dialog_actions.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout-v22/mtrl_alert_dialog_actions.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-ldpi_mtrl_ic_arrow_drop_up.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-ldpi/mtrl_ic_arrow_drop_up.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxhdpi_ic_mtrl_chip_checked_circle.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxhdpi/ic_mtrl_chip_checked_circle.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_design_navigation_item_separator.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/design_navigation_item_separator.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xhdpi_ic_mtrl_chip_checked_black.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xhdpi/ic_mtrl_chip_checked_black.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-hdpi_material_ic_edit_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-hdpi/material_ic_edit_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_mtrl_alert_select_dialog_item.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/mtrl_alert_select_dialog_item.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_material_slider_inactive_track_color.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/material_slider_inactive_track_color.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_material_slider_active_tick_marks_color.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/material_slider_active_tick_marks_color.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/xml_standalone_badge_offset.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/xml/standalone_badge_offset.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/anim_btn_radio_to_on_mtrl_dot_group_animation.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/anim/btn_radio_to_on_mtrl_dot_group_animation.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-hdpi_mtrl_ic_arrow_drop_down.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-hdpi/mtrl_ic_arrow_drop_down.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_ic_scan.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/ic_scan.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_chip_close_icon_tint.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_chip_close_icon_tint.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_text_btn_text_color_selector.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_text_btn_text_color_selector.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_fab_ripple_color.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_fab_ripple_color.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_select_dialog_singlechoice_material.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/select_dialog_singlechoice_material.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-ldpi_btn_checkbox_checked_mtrl.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-ldpi/btn_checkbox_checked_mtrl.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/anim-v21_design_bottom_sheet_slide_out.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/anim-v21/design_bottom_sheet_slide_out.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/animator_nav_default_exit_anim.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/animator/nav_default_exit_anim.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-hdpi_btn_checkbox_checked_mtrl.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-hdpi/btn_checkbox_checked_mtrl.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_mtrl_picker_header_fullscreen.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/mtrl_picker_header_fullscreen.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/anim-v21_fragment_fast_out_extra_slow_in.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/anim-v21/fragment_fast_out_extra_slow_in.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout-v21_fragment_mic_colorful.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout-v21/fragment_mic_colorful.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout-land_mtrl_picker_header_dialog.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout-land/mtrl_picker_header_dialog.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_ic_del.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/ic_del.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable_btn_radio_off_to_on_mtrl_animation.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/drawable/btn_radio_off_to_on_mtrl_animation.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxhdpi_material_ic_calendar_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxhdpi/material_ic_calendar_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_ic_add_fun.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/ic_add_fun.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout-v21_notification_template_icon_group.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout-v21/notification_template_icon_group.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_ic_rewind.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/ic_rewind.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxhdpi_mtrl_ic_arrow_drop_down.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxhdpi/mtrl_ic_arrow_drop_down.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_layout_topbar.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/layout_topbar.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxhdpi_mtrl_ic_arrow_drop_up.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxhdpi/mtrl_ic_arrow_drop_up.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-anydpi-v21_ic_mtrl_chip_checked_black.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-anydpi-v21/ic_mtrl_chip_checked_black.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable_design_fab_background.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/drawable/design_fab_background.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_mtrl_calendar_days_of_week.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/mtrl_calendar_days_of_week.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_ic_line.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/ic_line.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/anim_mtrl_bottom_sheet_slide_out.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/anim/mtrl_bottom_sheet_slide_out.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable_mtrl_popupmenu_background_dark.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/drawable/mtrl_popupmenu_background_dark.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxxhdpi_ic_mtrl_checked_circle.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxxhdpi/ic_mtrl_checked_circle.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_choice_chip_text_color.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_choice_chip_text_color.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_test_toolbar_custom_background.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/test_toolbar_custom_background.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_mtrl_calendar_year.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/mtrl_calendar_year.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_mtrl_alert_select_dialog_singlechoice.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/mtrl_alert_select_dialog_singlechoice.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxxhdpi_btn_checkbox_unchecked_mtrl.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxxhdpi/btn_checkbox_unchecked_mtrl.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout-v22_activity_colorful.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout-v22/activity_colorful.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-mdpi_btn_radio_off_mtrl.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-mdpi/btn_radio_off_mtrl.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_chip_background_color.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_chip_background_color.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-ldpi_ic_mtrl_chip_checked_black.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-ldpi/ic_mtrl_chip_checked_black.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_btn_text_btn_ripple_color.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_btn_text_btn_ripple_color.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_design_navigation_menu_item.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/design_navigation_menu_item.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-anydpi-v21_ic_launcher_background.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-anydpi-v21/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-anydpi-v21_btn_radio_off_mtrl.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-anydpi-v21/btn_radio_off_mtrl.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_ic_set.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/ic_set.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_icon_timer.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/icon_timer.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_ic_ble.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/ic_ble.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_mtrl_calendar_months.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/mtrl_calendar_months.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/anim_btn_checkbox_to_unchecked_box_inner_merged_animation.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/anim/btn_checkbox_to_unchecked_box_inner_merged_animation.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-mdpi_icon_color.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-mdpi/icon_color.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_select_dialog_item_material.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/select_dialog_item_material.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-ldpi_ic_mtrl_chip_close_circle.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-ldpi/ic_mtrl_chip_close_circle.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-v21_design_bottom_navigation_item_background.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/drawable-v21/design_bottom_navigation_item_background.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-hdpi_icon_music.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-hdpi/icon_music.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable_notification_tile_bg.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/drawable/notification_tile_bg.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_design_error.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/design_error.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_calendar_selected_range.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_calendar_selected_range.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_fab_bg_color_selector.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_fab_bg_color_selector.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxxhdpi_ic_mtrl_chip_checked_circle.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxxhdpi/ic_mtrl_chip_checked_circle.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxxhdpi_material_ic_menu_arrow_up_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxxhdpi/material_ic_menu_arrow_up_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/anim_fragment_fast_out_extra_slow_in.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/anim/fragment_fast_out_extra_slow_in.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable_tooltip_frame_dark.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/drawable/tooltip_frame_dark.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_indicator_text_color.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_indicator_text_color.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-ldpi_material_ic_menu_arrow_down_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-ldpi/material_ic_menu_arrow_down_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xhdpi_icon_color.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xhdpi/icon_color.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_ic_save.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/ic_save.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-hdpi_material_ic_calendar_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-hdpi/material_ic_calendar_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_ic_about.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/ic_about.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-hdpi_icon_mode.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-hdpi/icon_mode.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-hdpi_material_ic_clear_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-hdpi/material_ic_clear_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/anim_nav_default_enter_anim.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/anim/nav_default_enter_anim.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxxhdpi_icon_mic.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxxhdpi/icon_mic.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxxhdpi_material_ic_menu_arrow_down_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxxhdpi/material_ic_menu_arrow_down_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxhdpi_btn_checkbox_checked_mtrl.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxhdpi/btn_checkbox_checked_mtrl.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_notification_template_custom_big.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/notification_template_custom_big.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_button_week.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/button_week.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-mdpi_material_ic_clear_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-mdpi/material_ic_clear_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/animator_mtrl_btn_state_list_anim.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/animator/mtrl_btn_state_list_anim.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_ic_chose.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/ic_chose.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xhdpi_icon_timer.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xhdpi/icon_timer.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_fragment_mic_colorful.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/fragment_mic_colorful.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xhdpi_material_ic_edit_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xhdpi/material_ic_edit_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-anydpi-v21_material_ic_keyboard_arrow_right_black_24dp.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-anydpi-v21/material_ic_keyboard_arrow_right_black_24dp.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxxhdpi_mtrl_ic_error.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxxhdpi/mtrl_ic_error.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_bottom_nav_colored_ripple_color.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_bottom_nav_colored_ripple_color.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/anim_design_snackbar_in.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/anim/design_snackbar_in.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_mtrl_alert_dialog.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/mtrl_alert_dialog.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_mtrl_layout_snackbar_include.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/mtrl_layout_snackbar_include.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-anydpi-v21_ic_mtrl_checked_circle.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-anydpi-v21/ic_mtrl_checked_circle.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_error.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_error.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_mtrl_calendar_month.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/mtrl_calendar_month.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_mtrl_calendar_month_navigation.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/mtrl_calendar_month_navigation.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable_btn_checkbox_unchecked_to_checked_mtrl_animation.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/drawable/btn_checkbox_unchecked_to_checked_mtrl_animation.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_icon_color.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/icon_color.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_mtrl_picker_actions.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/mtrl_picker_actions.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/xml_standalone_badge_gravity_bottom_end.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/xml/standalone_badge_gravity_bottom_end.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_mtrl_alert_dialog_title.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/mtrl_alert_dialog_title.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_mtrl_alert_select_dialog_multichoice.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/mtrl_alert_select_dialog_multichoice.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_btn_colors_03.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/btn_colors_03.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_material_on_primary_disabled.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/material_on_primary_disabled.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/anim_design_bottom_sheet_slide_out.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/anim/design_bottom_sheet_slide_out.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/anim_fragment_fade_enter.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/anim/fragment_fade_enter.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxxhdpi_ic_launcher_background.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxxhdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout-v21_fragment_mode_colorful.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout-v21/fragment_mode_colorful.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxhdpi_ic_music.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxhdpi/ic_music.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_material_on_background_emphasis_medium.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/material_on_background_emphasis_medium.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_ic_add.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/ic_add.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/interpolator_btn_checkbox_unchecked_mtrl_animation_interpolator_1.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/interpolator/btn_checkbox_unchecked_mtrl_animation_interpolator_1.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/xml_locales_config.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/xml/locales_config.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout-v22_fragment_color_colorful.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout-v22/fragment_color_colorful.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable_tooltip_frame_light.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/drawable/tooltip_frame_light.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_ic_fun_colorful.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/ic_fun_colorful.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/animator_mtrl_extended_fab_state_list_animator.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/animator/mtrl_extended_fab_state_list_animator.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxhdpi_ic_mtrl_chip_close_circle.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxhdpi/ic_mtrl_chip_close_circle.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-ldpi_material_ic_calendar_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-ldpi/material_ic_calendar_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_mtrl_picker_header_selection_text.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/mtrl_picker_header_selection_text.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout-v21_layout_dialog_time.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout-v21/layout_dialog_time.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_fragment_timer.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/fragment_timer.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_material_slider_thumb_color.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/material_slider_thumb_color.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_ic_in.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/ic_in.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-mdpi_mtrl_ic_cancel.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-mdpi/mtrl_ic_cancel.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_design_layout_snackbar.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/design_layout_snackbar.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_btn_text_btn_bg_color_selector.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_btn_text_btn_bg_color_selector.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/xml_standalone_badge_gravity_bottom_start.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/xml/standalone_badge_gravity_bottom_start.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-mdpi_icon_music.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-mdpi/icon_music.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxhdpi_material_ic_menu_arrow_down_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxhdpi/material_ic_menu_arrow_down_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/anim_design_bottom_sheet_slide_in.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/anim/design_bottom_sheet_slide_in.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-hdpi_icon_color.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-hdpi/icon_color.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/xml_splits0.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/xml/splits0.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_mtrl_picker_dialog.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/mtrl_picker_dialog.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_layout_set.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/layout_set.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_outlined_icon_tint.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_outlined_icon_tint.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_notification_template_part_time.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/notification_template_part_time.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_popupmenu_overlay_color.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_popupmenu_overlay_color.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-anydpi-v24_ic_launcher_foreground.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-anydpi-v24/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxxhdpi_ic_music.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxxhdpi/ic_music.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable_mtrl_dropdown_arrow.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/drawable/mtrl_dropdown_arrow.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxxhdpi_icon_music.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxxhdpi/icon_music.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxhdpi_material_ic_menu_arrow_up_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxhdpi/material_ic_menu_arrow_up_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/anim_mtrl_bottom_sheet_slide_in.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/anim/mtrl_bottom_sheet_slide_in.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/xml_standalone_badge_gravity_top_start.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/xml/standalone_badge_gravity_top_start.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-v23_mtrl_popupmenu_background_dark.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/drawable-v23/mtrl_popupmenu_background_dark.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_tabs_colored_ripple_color.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_tabs_colored_ripple_color.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_card_view_ripple.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_card_view_ripple.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-anydpi-v21_btn_checkbox_checked_mtrl.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-anydpi-v21/btn_checkbox_checked_mtrl.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxxhdpi_material_ic_edit_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxxhdpi/material_ic_edit_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/anim_fragment_open_enter.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/anim/fragment_open_enter.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_btn_bg_color_selector.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_btn_bg_color_selector.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/interpolator_btn_radio_to_on_mtrl_animation_interpolator_0.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/interpolator/btn_radio_to_on_mtrl_animation_interpolator_0.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable_style_frame_music.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/drawable/style_frame_music.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-anydpi-v21_material_ic_menu_arrow_down_black_24dp.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-anydpi-v21/material_ic_menu_arrow_down_black_24dp.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable_mtrl_dialog_background.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/drawable/mtrl_dialog_background.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_mtrl_picker_text_input_date.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/mtrl_picker_text_input_date.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-ldpi_btn_checkbox_unchecked_mtrl.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-ldpi/btn_checkbox_unchecked_mtrl.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_test_mtrl_calendar_day.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/test_mtrl_calendar_day.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_ic_not_chose.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/ic_not_chose.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-ldpi_material_ic_menu_arrow_up_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-ldpi/material_ic_menu_arrow_up_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/interpolator_btn_checkbox_checked_mtrl_animation_interpolator_1.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/interpolator/btn_checkbox_checked_mtrl_animation_interpolator_1.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-hdpi_mtrl_ic_arrow_drop_up.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-hdpi/mtrl_ic_arrow_drop_up.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_fragment_mode_colorful.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/fragment_mode_colorful.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_ic_reduce.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/ic_reduce.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/animator_mtrl_extended_fab_show_motion_spec.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/animator/mtrl_extended_fab_show_motion_spec.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/anim_btn_checkbox_to_checked_icon_null_animation.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/anim/btn_checkbox_to_checked_icon_null_animation.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/interpolator_mtrl_linear.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/interpolator/mtrl_linear.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-mdpi_material_ic_edit_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-mdpi/material_ic_edit_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_design_navigation_item_header.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/design_navigation_item_header.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_radiobutton_themeable_attribute_color.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/radiobutton_themeable_attribute_color.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/animator_nav_default_pop_enter_anim.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/animator/nav_default_pop_enter_anim.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/xml_standalone_badge.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/xml/standalone_badge.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_view_wheel_date_picker.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/view_wheel_date_picker.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-mdpi_btn_radio_on_mtrl.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-mdpi/btn_radio_on_mtrl.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout-v21_fragment_music.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout-v21/fragment_music.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/animator_mtrl_chip_state_list_anim.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/animator/mtrl_chip_state_list_anim.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout-v22_dialog_set_line.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout-v22/dialog_set_line.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_test_mtrl_calendar_day_selected.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/test_mtrl_calendar_day_selected.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxxhdpi_mtrl_ic_cancel.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxxhdpi/mtrl_ic_cancel.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_test_action_chip.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/test_action_chip.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_icon_mic.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/icon_mic.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_card_view_foreground.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_card_view_foreground.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_test_toolbar_elevation.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/test_toolbar_elevation.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-hdpi_ic_mtrl_checked_circle.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-hdpi/ic_mtrl_checked_circle.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/anim-v21_mtrl_bottom_sheet_slide_in.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/anim-v21/mtrl_bottom_sheet_slide_in.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-mdpi_icon_timer.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-mdpi/icon_timer.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_text_view_with_line_height_from_style.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/text_view_with_line_height_from_style.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_dialog_set_line.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/dialog_set_line.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xhdpi_btn_checkbox_unchecked_mtrl.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xhdpi/btn_checkbox_unchecked_mtrl.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-ldpi_material_ic_edit_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-ldpi/material_ic_edit_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_ic_back.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/ic_back.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_test_toolbar.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/test_toolbar.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_design_bottom_sheet_dialog.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/design_bottom_sheet_dialog.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-anydpi-v21_ic_launcher_foreground.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-anydpi-v21/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/anim_fragment_close_exit.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/anim/fragment_close_exit.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/animator_mtrl_fab_transformation_sheet_expand_spec.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/animator/mtrl_fab_transformation_sheet_expand_spec.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_ic_function.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/ic_function.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/anim_btn_checkbox_to_checked_box_outer_merged_animation.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/anim/btn_checkbox_to_checked_box_outer_merged_animation.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxxhdpi_material_ic_clear_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxxhdpi/material_ic_clear_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_ic_bt_on.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/ic_bt_on.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_music_item.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/music_item.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/anim_translate_dialog_out.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/anim/translate_dialog_out.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-hdpi_btn_radio_on_mtrl.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-hdpi/btn_radio_on_mtrl.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_test_design_checkbox.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/test_design_checkbox.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxhdpi_ic_mtrl_chip_checked_black.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxhdpi/ic_mtrl_chip_checked_black.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xhdpi_mtrl_ic_cancel.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xhdpi/mtrl_ic_cancel.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/anim_btn_radio_to_on_mtrl_ring_outer_animation.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/anim/btn_radio_to_on_mtrl_ring_outer_animation.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/animator_mtrl_card_state_list_anim.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/animator/mtrl_card_state_list_anim.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_choice_chip_background_color.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_choice_chip_background_color.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_layout_ble_topbar.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/layout_ble_topbar.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_icon_music.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/icon_music.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout-v22_fragment_timer.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout-v22/fragment_timer.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-hdpi_ic_music.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-hdpi/ic_music.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxxhdpi_btn_radio_on_mtrl.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxxhdpi/btn_radio_on_mtrl.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-ldpi_mtrl_ic_cancel.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-ldpi/mtrl_ic_cancel.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-mdpi_ic_mtrl_chip_checked_black.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-mdpi/ic_mtrl_chip_checked_black.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-mdpi_ic_launcher_foreground.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-mdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xhdpi_ic_mtrl_chip_checked_circle.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xhdpi/ic_mtrl_chip_checked_circle.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-ldpi_material_ic_keyboard_arrow_right_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-ldpi/material_ic_keyboard_arrow_right_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout-v21_fragment_color_colorful.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout-v21/fragment_color_colorful.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-mdpi_material_ic_menu_arrow_down_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-mdpi/material_ic_menu_arrow_down_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_design_layout_snackbar_include.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/design_layout_snackbar_include.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxxhdpi_ic_mtrl_chip_close_circle.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxxhdpi/ic_mtrl_chip_close_circle.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_mtrl_picker_text_input_date_range.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/mtrl_picker_text_input_date_range.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-mdpi_material_ic_calendar_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-mdpi/material_ic_calendar_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_navigation_item_text_color.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_navigation_item_text_color.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout-v21_test_design_radiobutton.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout-v21/test_design_radiobutton.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-ldpi_ic_mtrl_chip_checked_circle.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-ldpi/ic_mtrl_chip_checked_circle.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-ldpi_btn_radio_on_mtrl.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-ldpi/btn_radio_on_mtrl.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-ldpi_mtrl_ic_error.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-ldpi/mtrl_ic_error.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_filled_icon_tint.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_filled_icon_tint.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_material_slider_halo_color.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/material_slider_halo_color.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/animator_design_fab_show_motion_spec.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/animator/design_fab_show_motion_spec.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_dialog_set_point.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/dialog_set_point.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xhdpi_btn_checkbox_checked_mtrl.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xhdpi/btn_checkbox_checked_mtrl.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout-v22_fragment_music.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout-v22/fragment_music.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_ic_on.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/ic_on.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_mtrl_alert_dialog_actions.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/mtrl_alert_dialog_actions.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/animator-v21_design_appbar_state_list_animator.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/animator-v21/design_appbar_state_list_animator.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-hdpi_mtrl_ic_cancel.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-hdpi/mtrl_ic_cancel.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_tabs_icon_color_selector_colored.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_tabs_icon_color_selector_colored.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-anydpi-v21_material_ic_clear_black_24dp.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-anydpi-v21/material_ic_clear_black_24dp.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_ic_off.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/ic_off.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_ic_point.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/ic_point.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout-v21_test_design_checkbox.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout-v21/test_design_checkbox.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/anim_btn_checkbox_to_unchecked_check_path_merged_animation.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/anim/btn_checkbox_to_unchecked_check_path_merged_animation.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-hdpi_material_ic_keyboard_arrow_left_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-hdpi/material_ic_keyboard_arrow_left_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/interpolator_btn_radio_to_off_mtrl_animation_interpolator_0.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/interpolator/btn_radio_to_off_mtrl_animation_interpolator_0.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-mdpi_ic_mtrl_chip_checked_circle.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-mdpi/ic_mtrl_chip_checked_circle.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxxhdpi_mtrl_ic_arrow_drop_down.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxxhdpi/mtrl_ic_arrow_drop_down.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout-v22_fragment_mic_colorful.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout-v22/fragment_mic_colorful.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_design_navigation_item.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/design_navigation_item.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-hdpi_material_ic_keyboard_arrow_right_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-hdpi/material_ic_keyboard_arrow_right_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable_design_snackbar_background.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/drawable/design_snackbar_background.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_fragment_color_colorful.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/fragment_color_colorful.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-mdpi_material_ic_keyboard_arrow_right_black_24dp.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-mdpi/material_ic_keyboard_arrow_right_black_24dp.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-mdpi_mtrl_ic_arrow_drop_down.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-mdpi/mtrl_ic_arrow_drop_down.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_btn_text_color_selector.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_btn_text_color_selector.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-anydpi-v21_ic_music.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-anydpi-v21/ic_music.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxhdpi_btn_colors_01.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxhdpi/btn_colors_01.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-hdpi_ic_launcher_background.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-hdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-xxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-xxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_chip_surface_color.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_chip_surface_color.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/mipmap-xxxhdpi_icon_timer.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/mipmap-xxxhdpi/icon_timer.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_material_on_background_emphasis_high_type.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/material_on_background_emphasis_high_type.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-anydpi-v21_material_ic_menu_arrow_up_black_24dp.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-anydpi-v21/material_ic_menu_arrow_up_black_24dp.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-ldpi_ic_mtrl_checked_circle.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-ldpi/ic_mtrl_checked_circle.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_fab_icon_text_color_selector.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_fab_icon_text_color_selector.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_calendar_item_stroke_color.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_calendar_item_stroke_color.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-mdpi_ic_launcher_background.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-mdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-mdpi_mtrl_ic_error.png.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-mdpi/mtrl_ic_error.png"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_test_reflow_chipgroup.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/test_reflow_chipgroup.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/layout_test_toolbar_surface.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/layout/test_toolbar_surface.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable-anydpi-v21_mtrl_ic_arrow_drop_up.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-pngs-47:/drawable-anydpi-v21/mtrl_ic_arrow_drop_up.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/color_mtrl_bottom_nav_ripple_color.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/color/mtrl_bottom_nav_ripple_color.xml"
+    },
+    {
+        "merged": "com.lenzetech.ledcolorful.app-debug-51:/drawable_style_circle.xml.flat",
+        "source": "com.lenzetech.ledcolorful.app-main-53:/drawable/style_circle.xml"
+    }
+]

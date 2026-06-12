@@ -1,0 +1,60 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.lenzetech.ledcolorful.app-mergeDebugResources-49:/values-large-v4/values-large-v4.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\User\\Documents\\PROJECT ANDROID\\symphonylight-decompile\\AndroidProject\\app\\src\\main\\res\\values-large\\dimens.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8",
+                        "startColumns": "4,4,4,4,4,4,4",
+                        "startOffsets": "57,117,178,239,299,359,417",
+                        "endColumns": "58,59,59,58,58,56,56",
+                        "endOffsets": "111,172,233,293,353,411,469"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6,7,8",
+                        "startColumns": "4,4,4,4,4,4,4",
+                        "startOffsets": "55,114,174,234,293,352,409",
+                        "endColumns": "58,59,59,58,58,56,56",
+                        "endOffsets": "109,169,229,288,347,404,461"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\User\\.gradle\\caches\\transforms-3\\5276265ca4f4f698fca5323ceb023b11\\transformed\\appcompat-1.6.1\\res\\values-large-v4\\values-large-v4.xml",
+                    "from": {
+                        "startLines": "9,10",
+                        "startColumns": "4,4",
+                        "startOffsets": "532,636",
+                        "endColumns": "103,115",
+                        "endOffsets": "631,747"
+                    },
+                    "to": {
+                        "startLines": "9,10",
+                        "startColumns": "4,4",
+                        "startOffsets": "466,570",
+                        "endColumns": "103,115",
+                        "endOffsets": "565,681"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\User\\.gradle\\caches\\transforms-3\\09c93babe2c7c64f58d56d0d311125a5\\transformed\\material-1.11.0\\res\\values-large-v4\\values-large-v4.xml",
+                    "from": {
+                        "startLines": "2,3,4,5",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "55,169,285,407",
+                        "endColumns": "113,115,121,133",
+                        "endOffsets": "164,280,402,536"
+                    },
+                    "to": {
+                        "startLines": "11,12,13,14",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "686,800,916,1038",
+                        "endColumns": "113,115,121,133",
+                        "endOffsets": "795,911,1033,1167"
+                    }
+                }
+            ]
+        }
+    ]
+}
